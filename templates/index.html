@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature 论文下载器</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Socket.IO CDN -->
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+    <!-- 顶部标题栏 -->
+    <header class="top-bar">
+        <button class="sidebar-toggle" id="sidebarToggle" title="切换设置面板">&#9776;</button>
+        <div class="logo-area">
+            <h1 class="logo-text">Nature 论文下载器</h1>
+            <span class="logo-sub">批量搜索和下载 Nature 系列期刊论文</span>
+        </div>
+        <div class="conn-status" id="connStatus">
+            <span class="dot"></span> <span class="conn-text">连接中...</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- ====== 左侧配置面板 ====== -->
+        <aside class="left-panel" id="leftPanel">
+            <!-- 关键词管理 -->
+            <section class="card">
+                <h2 class="card-title">搜索关键词</h2>
+                <!-- 关键词集合 -->
+                <div class="kw-set-row">
+                    <label>配置:</label>
+                    <select id="kwSetCombo"><option value="">--</option></select>
+                    <button class="btn-sm btn-accent" id="saveKwSetBtn">保存</button>
+                    <button class="btn-sm btn-danger-outline" id="delKwSetBtn">删除</button>
+                </div>
+                <!-- 输入行 -->
+                <div class="input-row">
+                    <input type="text" id="kwInput" placeholder="输入关键词后回车添加...">
+                    <button class="btn-sm btn-accent" id="addKwBtn">添加</button>
+                    <button class="btn-sm btn-danger-outline" id="clearKwBtn">清空</button>
+                </div>
+                <!-- 关键词标签区 -->
+                <div class="kw-tags" id="kwTags"></div>
+                <div class="kw-count" id="kwCount">共 0 个关键词</div>
+                <!-- 搜索历史 -->
+                <div class="search-history-section" id="searchHistorySection" style="display:none;">
+                    <div class="search-history-header">
+                        <span class="search-history-icon">🕐</span>
+                        <span class="search-history-label">搜索历史</span>
+                        <button class="search-history-clear" id="clearSearchHistoryBtn" title="清空搜索历史">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                        </button>
+                    </div>
+                    <div class="search-history-chips" id="searchHistoryChips"></div>
+                </div>
+                <!-- 搜索匹配模式 -->
+                <div class="search-mode-row">
+                    <label class="radio-label">
+                        <input type="radio" name="searchMode" value="any" checked> 任意关键词命中
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="searchMode" value="all"> 全部关键词命中
+                    </label>
+                </div>
+            </section>
+
+            <!-- 快捷关键词（可折叠） -->
+            <div class="quick-keywords">
+                <button class="quick-toggle" id="quickToggle">
+                    <span>快捷关键词</span>
+                    <span class="toggle-arrow" id="quickArrow">&#9654;</span>
+                </button>
+                <div class="quick-panel" id="quickPanel">
+                    <div class="kw-category">
+                        <div class="kw-category-title">草图 Sketch</div>
+                        <div class="quick-row">
+                            <button class="btn-tag" data-kw="sketch">sketch</button>
+                            <button class="btn-tag" data-kw="sketch recognition">sketch recognition</button>
+                            <button class="btn-tag" data-kw="sketch generation">sketch generation</button>
+                            <button class="btn-tag" data-kw="sketch-based retrieval">sketch retrieval</button>
+                            <button class="btn-tag" data-kw="sketch-to-3D">sketch-to-3D</button>
+                        </div>
+                    </div>
+                    <div class="kw-category">
+                        <div class="kw-category-title">多视图 Multi-view</div>
+                        <div class="quick-row">
+                            <button class="btn-tag" data-kw="multi-view">multi-view</button>
+                            <button class="btn-tag" data-kw="multi-view stereo">multi-view stereo</button>
+                            <button class="btn-tag" data-kw="multi-view learning">multi-view learning</button>
+                        </div>
+                    </div>
+                    <div class="kw-category">
+                        <div class="kw-category-title">CAD / 工程设计</div>
+                        <div class="quick-row">
+                            <button class="btn-tag" data-kw="CAD">CAD</button>
+                            <button class="btn-tag" data-kw="Computer-Aided Design">Computer-Aided Design</button>
+                            <button class="btn-tag" data-kw="Computer-Aided Engineering">Computer-Aided Engineering</button>
+                            <button class="btn-tag" data-kw="Computer-Aided Manufacturing">Computer-Aided Manufacturing</button>
+                            <button class="btn-tag" data-kw="parametric modeling">parametric modeling</button>
+                            <button class="btn-tag" data-kw="generative design">generative design</button>
+                            <button class="btn-tag" data-kw="topology optimization">topology optimization</button>
+                            <button class="btn-tag" data-kw="shape optimization">shape optimization</button>
+                            <button class="btn-tag" data-kw="design automation">design automation</button>
+                            <button class="btn-tag" data-kw="B-rep">B-rep</button>
+                            <button class="btn-tag" data-kw="isogeometric analysis">isogeometric analysis</button>
+                        </div>
+                    </div>
+                    <div class="kw-category">
+                        <div class="kw-category-title">识别 Recognition</div>
+                        <div class="quick-row">
+                            <button class="btn-tag" data-kw="object recognition">object recognition</button>
+                            <button class="btn-tag" data-kw="3D object recognition">3D recognition</button>
+                            <button class="btn-tag" data-kw="shape recognition">shape recognition</button>
+                            <button class="btn-tag" data-kw="fine-grained recognition">fine-grained recognition</button>
+                        </div>
+                    </div>
+                    <div class="kw-category">
+                        <div class="kw-category-title">生成 Generation</div>
+                        <div class="quick-row">
+                            <button class="btn-tag" data-kw="generative model">generative model</button>
+                            <button class="btn-tag" data-kw="diffusion model">diffusion model</button>
+                            <button class="btn-tag" data-kw="3D generation">3D generation</button>
+                            <button class="btn-tag" data-kw="text-to-3D">text-to-3D</button>
+                            <button class="btn-tag" data-kw="image generation">image generation</button>
+                        </div>
+                    </div>
+                    <div class="kw-category">
+                        <div class="kw-category-title">3D / 点云 / 神经渲染</div>
+                        <div class="quick-row">
+                            <button class="btn-tag" data-kw="3D">3D</button>
+                            <button class="btn-tag" data-kw="point cloud">point cloud</button>
+                            <button class="btn-tag" data-kw="LiDAR">LiDAR</button>
+                            <button class="btn-tag" data-kw="NeRF">NeRF</button>
+                            <button class="btn-tag" data-kw="3D Gaussian splatting">3DGS</button>
+                            <button class="btn-tag" data-kw="3D reconstruction">3D reconstruction</button>
+                            <button class="btn-tag" data-kw="semantic segmentation">segmentation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 下载参数 -->
+            <section class="card">
+                <h2 class="card-title">下载参数</h2>
+                <div class="param-grid">
+                    <label>起始年份:</label>
+                    <input type="number" id="startYear" value="2021" min="2000" max="2030">
+                    <label>结束年份:</label>
+                    <input type="number" id="endYear" value="2026" min="2000" max="2030">
+                    <label>搜索页数:</label>
+                    <input type="number" id="maxPages" value="5" min="1" max="100">
+                    <label>请求延迟(秒):</label>
+                    <input type="number" id="delay" value="2" min="1" max="30">
+                    <label>保存目录:</label>
+                    <input type="text" id="saveDir" value="papers">
+                    <label>文章类型:</label>
+                    <select id="articleType">
+                        <option value="" selected>全部类型</option>
+                        <option value="research">研究论文 (Research)</option>
+                        <option value="review">综述 (Review)</option>
+                        <option value="news">新闻 (News)</option>
+                        <option value="editorial">社论 (Editorial)</option>
+                        <option value="correspondence">通讯 (Correspondence)</option>
+                        <option value="comment">评论 (Comment)</option>
+                        <option value="letter">信函 (Letter)</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- 选项 -->
+            <section class="card card-options">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="keywordFilter" checked> 严格关键词过滤
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="autoTranslate" checked> 自动翻译标题
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="useScihub"> 启用 Sci-Hub 备用下载
+                </label>
+            </section>
+
+            <!-- 代理 -->
+            <section class="card">
+                <h2 class="card-title">网络代理（可选）</h2>
+                <p class="hint-text">格式: http://127.0.0.1:7890 或 socks5://127.0.0.1:1080</p>
+                <input type="text" id="proxyInput" placeholder="留空则不使用代理...">
+            </section>
+
+            <!-- DOI 直接下载 -->
+            <section class="card">
+                <h2 class="card-title">DOI 直接下载</h2>
+                <p class="hint-text">输入论文 DOI（如 10.1038/s44172-026-00692-7）直接下载</p>
+                <div class="doi-input-row">
+                    <input type="text" id="doiInput" placeholder="10.1038/...">
+                    <button class="btn-sm btn-accent" id="doiDownloadBtn">下载</button>
+                </div>
+                <div class="doi-status" id="doiStatus"></div>
+            </section>
+        </aside>
+
+        <!-- ====== 右侧主内容区 ====== -->
+        <main class="right-panel">
+            <!-- 统计卡片 -->
+            <div class="stat-cards">
+                <div class="stat-card stat-found">
+                    <div class="stat-label">已发现</div>
+                    <div class="stat-value" id="statFound">0</div>
+                </div>
+                <div class="stat-card stat-downloaded">
+                    <div class="stat-label">已下载</div>
+                    <div class="stat-value" id="statDownloaded">0</div>
+                </div>
+                <div class="stat-card stat-failed">
+                    <div class="stat-label">下载失败</div>
+                    <div class="stat-value" id="statFailed">0</div>
+                </div>
+                <div class="stat-card stat-skipped">
+                    <div class="stat-label">已跳过</div>
+                    <div class="stat-value" id="statSkipped">0</div>
+                </div>
+            </div>
+
+            <!-- 下载进度信息 -->
+            <div class="progress-section">
+                <!-- 第一行：主要进度 -->
+                <div class="progress-bar-wrap">
+                    <div class="progress-bar-fill" id="progressBarFill"></div>
+                </div>
+                <div class="speed-row">
+                    <span id="progressText">等待开始...</span>
+                    <span id="speedLabel"></span>
+                    <span id="sizeLabel"></span>
+                    <span id="etaText"></span>
+                </div>
+                <!-- 第二行：当前文件 + 实时统计 -->
+                <div class="progress-detail-row">
+                    <span id="currentFileLabel" class="current-file-info"></span>
+                    <span id="downloadStatsLabel" class="download-stats-info"></span>
+                </div>
+            </div>
+
+            <!-- 操作按钮 -->
+            <div class="action-btns">
+                <!-- 主操作 -->
+                <div class="btn-group">
+                    <button class="btn btn-primary" id="searchBtn">搜索</button>
+                    <button class="btn btn-accent-outline" id="downloadAllBtn">一键搜索并下载</button>
+                </div>
+                <!-- 任务控制（运行时显示） -->
+                <div class="btn-group task-controls" id="taskControls">
+                    <button class="btn btn-warning" id="pauseBtn" disabled>暂停</button>
+                    <button class="btn btn-danger" id="stopBtn" disabled>停止</button>
+                </div>
+                <div class="spacer"></div>
+                <!-- 下载选中（独立显示） -->
+                <button class="btn btn-success" id="downloadSelBtn" disabled>下载选中 (0)</button>
+                <!-- 更多操作 -->
+                <div class="more-actions">
+                    <button class="btn btn-outline" id="moreBtn">更多 ▾</button>
+                    <div class="more-menu" id="moreMenu">
+                        <button class="more-menu-item" id="configBtn"><span class="menu-icon">💾</span> 保存配置</button>
+                        <button class="more-menu-item" id="downloadZipBtn"><span class="menu-icon">📦</span> 打包下载 ZIP</button>
+                        <div class="more-menu-sep"></div>
+                        <button class="more-menu-item" id="retryFailedBtn"><span class="menu-icon">🔄</span> 重试失败</button>
+                        <button class="more-menu-item" id="exportFailedBtn"><span class="menu-icon">📋</span> 导出失败列表</button>
+                        <div class="more-menu-sep"></div>
+                        <button class="more-menu-item" id="showGuideBtn"><span class="menu-icon">📖</span> 查看使用引导</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 页 -->
+            <div class="tabs">
+                <button class="tab active" data-tab="articles">文章列表</button>
+                <button class="tab" data-tab="logs">运行日志</button>
+                <button class="tab" data-tab="history">历史记录</button>
+                <button class="tab" data-tab="charts">统计图表</button>
+            </div>
+
+            <!-- Tab 内容 -->
+            <div class="tab-content">
+                <!-- 文章列表 -->
+                <div class="tab-pane active" id="tab-articles">
+                    <div class="toolbar">
+                        <button class="btn-sm" id="selectAllBtn">全选</button>
+                        <button class="btn-sm" id="deselectAllBtn">取消全选</button>
+                        <span class="article-count" id="articleCount"></span>
+                        <div class="spacer"></div>
+                        <label>排序:</label>
+                        <select id="sortCombo">
+                            <option>默认</option><option>年份 ↓</option><option>年份 ↑</option>
+                            <option>期刊 A-Z</option><option>标题 A-Z</option>
+                        </select>
+                        <label>年份:</label>
+                        <select id="filterYear"><option>全部</option></select>
+                        <label>期刊:</label>
+                        <select id="filterJournal"><option>全部</option></select>
+                        <button class="btn-sm" id="resetFilterBtn">重置</button>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="article-table" id="articleTable">
+                            <thead>
+                                <tr>
+                                    <th class="col-check"><input type="checkbox" id="headCheck"></th>
+                                    <th class="col-title">标题</th>
+                                    <th class="col-journal">期刊</th>
+                                    <th class="col-year">年份</th>
+                                    <th class="col-status">状态</th>
+                                </tr>
+                            </thead>
+                            <tbody id="articleBody"></tbody>
+                        </table>
+                    </div>
+                    <div class="pagination-bar" id="paginationBar">
+                        <button class="btn-sm" id="pageFirst">首页</button>
+                        <button class="btn-sm" id="pagePrev">上一页</button>
+                        <span class="page-info" id="pageInfo"></span>
+                        <button class="btn-sm" id="pageNext">下一页</button>
+                        <button class="btn-sm" id="pageLast">末页</button>
+                    </div>
+                </div>
+
+                <!-- 日志 -->
+                <div class="tab-pane" id="tab-logs">
+                    <div class="log-area" id="logArea"></div>
+                    <div class="log-actions">
+                        <button class="btn-sm" id="clearLogBtn">清空日志</button>
+                    </div>
+                </div>
+
+                <!-- 历史 -->
+                <div class="tab-pane" id="tab-history">
+                    <div class="table-wrap">
+                        <table class="history-table" id="historyTable">
+                            <thead>
+                                <tr>
+                                    <th>标题</th><th>期刊</th><th>年份</th><th>大小</th><th>下载时间</th><th class="col-link">操作</th>
+                                </tr>
+                            </thead>
+                            <tbody id="historyBody"></tbody>
+                        </table>
+                    </div>
+                    <div class="log-actions">
+                        <button class="btn-sm btn-danger-outline" id="clearHistoryBtn">清空历史</button>
+                    </div>
+                </div>
+
+                <!-- 统计图表 -->
+                <div class="tab-pane scrollable" id="tab-charts">
+                    <!-- 导出工具栏 -->
+                    <div class="charts-toolbar">
+                        <span class="charts-summary" id="chartsSummary"></span>
+                        <div class="spacer"></div>
+                        <button class="btn-sm" id="exportCsvBtn" title="导出统计为 CSV 文件">📥 导出 CSV</button>
+                        <button class="btn-sm" id="exportPngBtn" title="截图导出统计图表为 PNG">📸 导出截图</button>
+                    </div>
+                    <!-- 概览卡片 -->
+                    <div class="charts-overview" id="chartsOverview"></div>
+                    <div class="stats-grid">
+                        <div class="stats-panel">
+                            <h3 class="stats-title">按年份分布</h3>
+                            <div class="stats-bars" id="yearBars">
+                                <div class="stats-empty">暂无数据，搜索后自动统计</div>
+                            </div>
+                        </div>
+                        <div class="stats-panel">
+                            <h3 class="stats-title">按期刊分布</h3>
+                            <div class="stats-bars" id="journalBars">
+                                <div class="stats-empty">暂无数据，搜索后自动统计</div>
+                            </div>
+                        </div>
+                        <div class="stats-panel">
+                            <h3 class="stats-title">按关键词命中</h3>
+                            <div class="stats-bars" id="keywordBars">
+                                <div class="stats-empty">暂无数据，搜索后自动统计</div>
+                            </div>
+                        </div>
+                        <div class="stats-panel">
+                            <h3 class="stats-title">JCR 分区分布</h3>
+                            <div class="stats-bars" id="zoneBars">
+                                <div class="stats-empty">暂无数据，搜索后自动统计</div>
+                            </div>
+                        </div>
+                        <div class="stats-panel">
+                            <h3 class="stats-title">下载状态分布</h3>
+                            <div class="stats-bars" id="downloadBars">
+                                <div class="stats-empty">暂无数据，搜索后自动统计</div>
+                            </div>
+                        </div>
+                        <div class="stats-panel">
+                            <h3 class="stats-title">IF 影响因子 TOP 10</h3>
+                            <div class="stats-bars" id="ifTopBars">
+                                <div class="stats-empty">暂无数据，搜索后自动统计</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- 详情模态框 -->
+    <div class="modal-overlay" id="detailModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>论文详情</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- 新手引导 -->
+    <div class="guide-overlay" id="guideOverlay">
+        <div class="guide-modal">
+            <div class="guide-header">
+                <span class="guide-title" id="guideTitle">欢迎使用</span>
+                <span class="guide-step-indicator" id="guideStepIndicator">1 / 6</span>
+            </div>
+            <div class="guide-body">
+                <div class="guide-icon" id="guideIcon">&#128075;</div>
+                <h2 class="guide-heading" id="guideHeading">欢迎使用 Nature 论文下载器</h2>
+                <p class="guide-desc" id="guideDesc"></p>
+            </div>
+            <div class="guide-footer">
+                <button class="btn btn-outline guide-skip" id="guideSkipBtn">跳过</button>
+                <div class="guide-dots" id="guideDots"></div>
+                <div class="guide-nav">
+                    <button class="btn btn-outline" id="guidePrevBtn">上一步</button>
+                    <button class="btn btn-primary" id="guideNextBtn">下一步</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 自定义对话框（替代原生 confirm/prompt） -->
+    <div class="dialog-overlay" id="dialogOverlay">
+        <div class="dialog-box">
+            <div class="dialog-body">
+                <p class="dialog-msg" id="dialogMsg"></p>
+                <input type="text" class="dialog-input" id="dialogInput" style="display:none;">
+            </div>
+            <div class="dialog-actions">
+                <button class="btn btn-outline dialog-cancel" id="dialogCancelBtn">取消</button>
+                <button class="btn btn-primary dialog-ok" id="dialogOkBtn">确定</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast 通知 -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- 任务完成弹窗 -->
+    <div class="finish-overlay" id="finishOverlay">
+        <div class="finish-box">
+            <div class="finish-icon">
+                <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                    <circle cx="28" cy="28" r="28" fill="#22c55e" opacity="0.15"/>
+                    <circle cx="28" cy="28" r="20" fill="#22c55e" opacity="0.3"/>
+                    <path d="M20 28l5.5 5.5L36 22" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+            </div>
+            <div class="finish-title">任务完成</div>
+            <div class="finish-summary" id="finishSummary"></div>
+            <div class="finish-stats" id="finishStats"></div>
+            <button class="btn btn-primary finish-btn" id="finishOkBtn">知道了</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/socket.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

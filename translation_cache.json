@@ -1,0 +1,1190 @@
+{
+  "detection of wall damage in industrial heritage by fitting initial plane with 3d point cloud": {
+    "text": "用三维点云拟合初始平面检测工业遗产中的墙体损伤",
+    "ts": 1781764001.5381129
+  },
+  "slingbag: point cloud-based iterative algorithm for large-scale 3d photoacoustic imaging": {
+    "text": "SlingBAG：基于点云的大规模三维光声成像迭代算法",
+    "ts": 1781764003.687023
+  },
+  "researchers present slingbag, an iterative reconstruction algorithm for large-scale 3d photoacoustic imaging. it uses an adaptive point cloud model to achieve high-quality imaging from sparse data, notably cutting cost in both memory and time.": {
+    "text": "研究人员提出了SlingBAG，一种用于大规模3d光声成像的迭代重建算法。 它使用自适应点云模型从稀疏数据中实现高质量成像，显着降低了内存和时间成本。",
+    "ts": 1781764004.5710616
+  },
+  "decoding 3d cell morphology with interpretable point cloud models": {
+    "text": "利用可解释点云模型解码3d细胞形态",
+    "ts": 1781764007.3256633
+  },
+  "the morphology of fragmented cellular structures can be captured by converting microscopy images to 3d point clouds and analyzing them with rotation-invariant deep-learning models. these compact models represent a powerful alternative to conventional pixel-based analysis pipelines because they achieve high reconstruction and classification accuracies while remaining fast and biologically interpretable.": {
+    "text": "通过将显微镜图像转换为3D点云并使用旋转不变深度学习模型对其进行分析，可以捕获碎片细胞结构的形态。 这些紧凑的模型是传统基于像素的分析管道的强大替代方案，因为它们在保持快速和生物可解释的同时实现了较高的重建和分类精度。",
+    "ts": 1781764008.0449998
+  },
+  "dual-targeted adversarial noise for 3d point cloud classification model": {
+    "text": "三维点云分类模型的双目标对抗性噪声",
+    "ts": 1781764010.0781248
+  },
+  "a residual mamba point cloud classification framework for 3d terracotta warrior fragments": {
+    "text": "一种3d兵马俑碎片的残曼巴点云分类框架",
+    "ts": 1781764010.4786634
+  },
+  "generative adversarial networks for high-fidelity 3d point cloud completion": {
+    "text": "用于高保真3D点云完成的生成对抗网络",
+    "ts": 1781764012.2090764
+  },
+  "a noise-reduction algorithm for raw 3d point cloud data of asphalt pavement surface texture": {
+    "text": "沥青路面表面纹理原始三维点云数据的降噪算法",
+    "ts": 1781764012.570806
+  },
+  "application of 3d laser scanning technology for mapping and accuracy assessment of the point cloud model for the great achievement palace heritage building": {
+    "text": "3d激光扫描技术在大成就宫文物建筑点云模型测绘与精度评估中的应用",
+    "ts": 1781764013.257997
+  },
+  "deformation and disease detection of tulou based on multi-source 3d point cloud fusion": {
+    "text": "基于多源三维点云融合的土楼变形与病害检测",
+    "ts": 1781764014.6822474
+  },
+  "small underwater objects 3d point cloud dataset using mechanical scanning sonar": {
+    "text": "使用机械扫描声纳的小型水下物体3D点云数据集",
+    "ts": 1781764015.0084155
+  },
+  "bridging domain gaps in agricultural 3d point cloud classification using adversarial domain adaptation": {
+    "text": "利用对抗域适应在农业三维点云分类中弥合域差距",
+    "ts": 1781764016.7969036
+  },
+  "the texture of chinese garden rockery stones: based on 3d point cloud and 3d printing technology": {
+    "text": "中国园林假山石的纹理：基于3d点云和3d打印技术",
+    "ts": 1781764018.7680466
+  },
+  "surface and underwater human pose recognition based on temporal 3d point cloud deep learning": {
+    "text": "基于时间三维点云深度学习的水面和水下人体姿态识别",
+    "ts": 1781764019.22704
+  },
+  "3d point cloud lithology identification based on stratigraphically constrained continuous clustering": {
+    "text": "基于地层学约束连续聚类的三维点云岩性识别",
+    "ts": 1781764019.741971
+  },
+  "ai-driven point cloud framework for predicting solder joint reliability using 3d fea data": {
+    "text": "利用三维有限元数据预测焊点可靠性的人工智能驱动点云框架",
+    "ts": 1781764020.4287786
+  },
+  "annotated 3d point cloud dataset of broad-leaf legumes captured by high-throughput phenotyping platform": {
+    "text": "高通量表型平台捕获的阔叶豆科植物带注释的三维点云数据集",
+    "ts": 1781764020.760065
+  },
+  "irregular seeds dem parameters prediction based on 3d point cloud and ga-bp-ga optimization": {
+    "text": "基于三维点云和GA-BP-GA优化的不规则种子DEM参数预测",
+    "ts": 1781764021.5773475
+  },
+  "local-non-local complementary learning network for 3d point cloud analysis": {
+    "text": "用于3D点云分析的本地-非本地互补学习网络",
+    "ts": 1781764022.2510085
+  },
+  "community detection framework based on 3d shape descriptors for tree species classification in point cloud data": {
+    "text": "基于三维形状描述符的点云数据树种分类群落检测框架",
+    "ts": 1781764022.6050348
+  },
+  "transformer based 3d tooth segmentation via point cloud region partition": {
+    "text": "基于变压器的点云区域分区三维齿分割",
+    "ts": 1781764023.0745428
+  },
+  "point rotation invariant features and attention fusion network for point cloud registration of 3d shapes": {
+    "text": "三维形状点云配准的点旋转不变特征与注意力融合网络",
+    "ts": 1781764024.5357387
+  },
+  "spatial deformable transformer for 3d point cloud registration": {
+    "text": "用于三维点云配准的空间可变形变压器",
+    "ts": 1781764026.6950607
+  },
+  "labeled dataset of x-ray protein ligand images in 3d point cloud and validated deep learning models": {
+    "text": "三维点云中的x射线蛋白配体图像标记数据集和验证的深入学习模型",
+    "ts": 1781764027.4861822
+  },
+  "rohbau3d: a shell construction site 3d point cloud dataset": {
+    "text": "Rohbau3D:壳牌建筑工地三维点云数据集",
+    "ts": 1781764027.9270477
+  },
+  "group-aware and position-interactive learning for point cloud robust segmentation in subterranean environments": {
+    "text": "地下环境中点云鲁棒分割的群体感知和位置交互学习",
+    "ts": 1781765517.5834398
+  },
+  "a weld point cloud recognition method based on an improved light gradient boosting machine": {
+    "text": "一种基于改进光梯度提升机的焊缝点云识别方法",
+    "ts": 1781765517.9650455
+  },
+  "clem-reg: an automated point cloud-based registration algorithm for volume correlative light and electron microscopy": {
+    "text": "CLEM-Reg：一种基于点云的体积相关光和电子显微镜配准算法",
+    "ts": 1781765520.5061545
+  },
+  "clem-reg automates the three-dimensional alignment of volume correlative light and electron microscopy datasets by leveraging probabilistic point cloud registration techniques for fast and accurate results across diverse datasets.": {
+    "text": "CLEM-Reg通过利用概率点云配准技术在不同数据集之间快速准确地获得结果，自动对体积相关光和电子显微镜数据集进行三维对齐。",
+    "ts": 1781765520.8440988
+  },
+  "research on a point cloud registration method based on the combination of hash functions and the grey wolf optimizer": {
+    "text": "基于哈希函数与灰狼优化器组合的点云配准方法研究",
+    "ts": 1781765523.0530365
+  },
+  "multiscale voxel feature fusion network for large scale noisy point cloud completion in cultural heritage restoration": {
+    "text": "文化遗产修复中大规模噪声点云完成的多尺度体素特征融合网络",
+    "ts": 1781765523.3540037
+  },
+  "cross-domain multi-channel transformer for point cloud registration in cultural heritage digital preservation": {
+    "text": "文化遗产数字保存中点云登记的跨域多通道变压器",
+    "ts": 1781765524.9430537
+  },
+  "jiandu point cloud registration using high-resolution data and generalized t-student kernel": {
+    "text": "使用高分辨率数据和广义t-student内核的建都点云配准",
+    "ts": 1781765526.4159641
+  },
+  "dyremamba for efficient point cloud analysis with dynamic reordering and bidirectional state space modeling": {
+    "text": "DyReMamba用于动态重排序和双向状态空间建模的高效点云分析",
+    "ts": 1781765526.692689
+  },
+  "adaptive multi-sensor point cloud fusion for geometric reconstruction toward digital twin construction based on quality-driven weight optimization": {
+    "text": "基于质量驱动权重优化的几何重建自适应多传感器点云融合",
+    "ts": 1781765527.682694
+  },
+  "research on train wheel point cloud registration algorithm based on key points by fusing super-4pcs and icp": {
+    "text": "Super-4PCS与ICP融合基于关键点的列车轮点云配准算法研究",
+    "ts": 1781765528.0527132
+  },
+  "a point cloud simplification method using clustering and saliency for cultural heritage reconstruction": {
+    "text": "一种利用聚类和显着性进行文化遗产重建的点云简化方法",
+    "ts": 1781765528.591801
+  },
+  "learning improved representations in encoder-decoder networks for point cloud registration via point interaction modules": {
+    "text": "通过点交互模块学习用于点云配准的编码器-解码器网络中的改进表示",
+    "ts": 1781765529.5658033
+  },
+  "an aerial point cloud classification using point transformer via multi-feature fusion": {
+    "text": "基于多特征融合的点变换空中点云分类",
+    "ts": 1781765530.0967603
+  },
+  "multi-temporal analysis of mountainous terrain changes based on uav images and point cloud data": {
+    "text": "基于无人机图像和点云数据的山地地形变化多时间分析",
+    "ts": 1781765530.530075
+  },
+  "multiscale hierarchy denoising method for heritage building point cloud model noise removal": {
+    "text": "文物建筑点云模型噪声去除的多尺度层次去噪方法",
+    "ts": 1781765531.7284067
+  },
+  "partial contrastive point cloud self-supervised representation learning": {
+    "text": "部分对比点云自监督表示学习",
+    "ts": 1781765532.0376005
+  },
+  "automatic measurement of proximal femoral morphological parameters using point cloud semantic segmentation technology": {
+    "text": "利用点云语义分割技术自动测量股骨近端形态参数",
+    "ts": 1781765532.5716743
+  },
+  "cross modal networks for point cloud semantic segmentation of chinese ancient buildings": {
+    "text": "中国古建筑点云语义分割的交叉模态网络",
+    "ts": 1781765533.099666
+  },
+  "spcnnet: spiking point cloud neural network for morphological neuron classification": {
+    "text": "Spcnnet:用于形态神经元分类的尖点云神经网络",
+    "ts": 1781765533.8317642
+  },
+  "multi-stage refinement network for point cloud completion based on geodesic attention": {
+    "text": "基于测地线注意力的点云完井多级细化网络",
+    "ts": 1781765534.1273763
+  },
+  "development of a stream dtm generation methodology using uav-based sfm and lidar point cloud": {
+    "text": "基于无人机的SfM和激光雷达点云流DTM生成方法的开发",
+    "ts": 1781765534.5789824
+  },
+  "learning discriminative universal background knowledge for few-shot point cloud semantic segmentation of architectural cultural heritage": {
+    "text": "建筑文化遗产少拍点云语义分割的判别通用背景知识的学习",
+    "ts": 1781765535.0954397
+  },
+  "combined image block and dbscan processing for large field of view structured light point cloud denoising": {
+    "text": "用于大视场结构光点云去噪的组合图像块和DBSCAN处理",
+    "ts": 1781765536.2399387
+  },
+  "automated detection of cylindrical structures in complex pipelines using iterative point cloud segmentation and high-precision fitting": {
+    "text": "利用迭代点云分割和高精度拟合实现复杂管道中圆柱结构的自动检测",
+    "ts": 1781765536.68777
+  },
+  "individual segmentation method of ancient architectural components based on point cloud and construction techniques": {
+    "text": "基于点云和施工技术的古建筑构件个体分割方法",
+    "ts": 1781765537.7090554
+  },
+  "geometry-aware point cloud clustering for spherical-component aggregate modeling": {
+    "text": "用于球面分量集合体建模的几何感知点云聚类",
+    "ts": 1781765539.3689857
+  },
+  "detecting continuous structural heterogeneity in single molecule localization microscopy data with a point cloud variational auto-encoder": {
+    "text": "用点云变分自动编码器检测单分子定位显微镜数据中的连续结构异质性",
+    "ts": 1781765540.4666011
+  },
+  "three stream fusion network with color aware transformer for image to point cloud registration": {
+    "text": "具有颜色感知变压器的三流融合网络，用于图像到点云配准",
+    "ts": 1781765541.2764585
+  },
+  "nutritional assessment system integrating semantic segmentation and point cloud modeling techniques": {
+    "text": "融合语义分割和点云建模技术的营养评估系统",
+    "ts": 1781765541.8538413
+  },
+  "deep segmentation of 3+1d radar point cloud for real-time roadside traffic user detection": {
+    "text": "3+1D雷达点云深度分割，实现实时路边交通用户检测",
+    "ts": 1781765542.310895
+  },
+  "automatic cattle identification system based on color point cloud using hybrid pointnet++ siamese network": {
+    "text": "基于混合PointNet++连体网络的彩点云自动牛群识别系统",
+    "ts": 1781765543.7440467
+  },
+  "multi-scale neighborhood selection network for the great wall point cloud segmentation": {
+    "text": "长城点云分割的多尺度邻域选择网络",
+    "ts": 1781765545.2762372
+  },
+  "estimating strawberry weight for grading by picking robot with point cloud completion and multimodal fusion network": {
+    "text": "利用点云完成和多模态融合网络的采摘机器人估计草莓重量",
+    "ts": 1781765545.777045
+  },
+  "harsonet: a two-stage point cloud registration method integrating soft and hard matching": {
+    "text": "HarSoNet:一种融合软硬匹配的两阶段点云配准方法",
+    "ts": 1781765550.4943645
+  },
+  "frame points attention convolution for deep learning on point cloud": {
+    "text": "在点云上进行深度学习的帧点注意卷积",
+    "ts": 1781765550.7432916
+  },
+  "automated generation of archeological line drawings from sculpture point cloud based on weighted centroid projection": {
+    "text": "基于加权质心投影的雕塑点云考古线条图自动生成",
+    "ts": 1781765551.2609935
+  },
+  "geometrically aware transformer for point cloud analysis": {
+    "text": "用于点云分析的几何感知变压器",
+    "ts": 1781765551.7698677
+  },
+  "image-based laser point cloud building facade structure extraction method by considering semantic information": {
+    "text": "基于图像的考虑语义信息的激光点云建筑立面结构提取方法",
+    "ts": 1781765552.3629735
+  },
+  "yolov8 and point cloud fusion for enhanced road pothole detection and quantification": {
+    "text": "用于增强道路坑洞检测和量化的YOLOv8和点云融合",
+    "ts": 1781765552.7582605
+  },
+  "point cloud registration based on surface feature extraction and an improved grey wolf optimization algorithm": {
+    "text": "基于表面特征提取的点云配准及改进的灰狼优化算法",
+    "ts": 1781765553.2687068
+  },
+  "a point cloud segmentation network with hybrid convolution and differential channels": {
+    "text": "一种具有混合卷积和差分通道的点云分割网络",
+    "ts": 1781765553.790005
+  },
+  "efficient industrial point cloud anomaly detection via spatial context aggregation and selective anomalous feature generation": {
+    "text": "通过空间上下文聚合和选择性异常特征生成高效的工业点云异常检测",
+    "ts": 1781765556.168816
+  },
+  "deep learning-driven semantic segmentation and spatial analysis of quarry relic landscapes using point cloud data: insights from the shaoxing quarry relics": {
+    "text": "基于点云数据的采石场遗址深度语义分割与空间分析：绍兴采石场遗址的见解",
+    "ts": 1781765556.941567
+  },
+  "fine-grained vehicle recognition under low light conditions using efficientnet and image enhancement on lidar point cloud data": {
+    "text": "利用高效网络和激光雷达点云数据图像增强在低光条件下进行细粒度车辆识别",
+    "ts": 1781765558.4583814
+  },
+  "multi-scale sparse convolution and point convolution adaptive fusion point cloud semantic segmentation method": {
+    "text": "多尺度稀疏卷积和点卷积自适应融合点云语义分割方法",
+    "ts": 1781765558.9541802
+  },
+  "outdoor rgb and point cloud depth dataset for palm oil fresh fruit bunch ripeness classification and localization": {
+    "text": "棕榈油鲜果串成熟度分类与定位的室外RGB和点云深度数据集",
+    "ts": 1781765560.9888325
+  },
+  "self-built dataset for better generalization in point cloud registration": {
+    "text": "自建数据集，在点云配准中实现更好的泛化",
+    "ts": 1781765561.6125531
+  },
+  "lightweight vision architecture deployed in the terminal for safety monitoring and early warning of transmission lines": {
+    "text": "终端部署的轻量级视觉架构，用于输电线路的安全监控和预警",
+    "ts": 1781765566.2810614
+  },
+  "the study develops a lightweight vision model for monitoring transmission lines, integrating hazard detection, depth transformation, pose estimation, and point cloud structure sparsification to enhance real-time hazard detection and distance measurement, validated in diverse terrains and weather conditions.": {
+    "text": "该研究开发了一个用于监测输电线路的轻量级视觉模型，将危险检测、深度转换、姿态估计和点云结构稀疏化相结合，以增强在不同地形和天气条件下的实时危险检测和距离测量。",
+    "ts": 1781765566.603859
+  },
+  "in toto analysis of embryonic organisation reduces tissue diversity to two archetypes requiring specific cadherins": {
+    "text": "在胚胎组织的toto分析减少组织多样性到需要特定钙粘蛋白的两个原型",
+    "ts": 1781765572.127922
+  },
+  "using whole-embryo imaging and point cloud analysis, brambach et al. reveal that global tissue diversity can be reduced to two organisational archetypes, crystalline and amorphous, each requiring specific cadherin expression during development.": {
+    "text": "使用全胚胎成像和点云分析，Brambach等。 揭示全球组织多样性可以减少到两个组织原型，结晶和无定形，每个需要特定的钙粘蛋白表达在发展中。",
+    "ts": 1781765572.6272821
+  },
+  "combining quasi-one-dimensional modeling with region-wise structure analysis for rapid technology computer-aided design simulations of gate-all-around mosfets": {
+    "text": "将准一维建模与区域结构分析相结合，实现栅极全能Mosfet的快速技术计算机辅助设计仿真",
+    "ts": 1781766523.6351802
+  },
+  "kwang-woon lee and colleagues present an innovative algorithmic enhancement that enables faster and more efficient tcad device simulations. this breakthrough enables more efficient simulations of advanced semiconductor technologies and large-scale design.": {
+    "text": "Kwang-Woon Lee及其同事提出了一种创新的算法增强功能，可实现更快，更高效的TCAD设备仿真。 这一突破使先进半导体技术和大规模设计的仿真更加高效。",
+    "ts": 1781766523.9453022
+  },
+  "author correction: economic renovation of a hillside drip irrigation system using drip tape inlet pressure regulators under computer-aided design": {
+    "text": "作者更正：计算机辅助设计下使用滴灌带入口压力调节器的山坡滴灌系统的经济改造",
+    "ts": 1781766525.5783966
+  },
+  "economic renovation of a hillside drip irrigation system using drip tape inlet pressure regulators under computer-aided design": {
+    "text": "计算机辅助设计下使用滴灌带入口压力调节器的山坡滴灌系统的经济改造",
+    "ts": 1781766525.8931081
+  },
+  "computer-aided design of piezoelectric systems operating as machine assemblies or subassemblies": {
+    "text": "作为机器组件或子组件运行的压电系统的计算机辅助设计",
+    "ts": 1781766526.3975883
+  },
+  "automated design of scaffold-free dna wireframe nanostructures": {
+    "text": "无支架DNA线框纳米结构的自动化设计",
+    "ts": 1781766526.9122658
+  },
+  "most of computer-aided design tools in dna nanotechnology are committed to the scaffolded dna origami method. here, the authors present an automated design pipeline braids for creating dna wireframe nanostructures based on a scaffold-free molecular self-assembly approach.": {
+    "text": "DNA纳米技术中的大多数计算机辅助设计工具都致力于支架DNA折纸方法。 在这里，作者提出了一种基于无支架分子自组装方法创建DNA线框纳米结构的自动化设计流水线编织。",
+    "ts": 1781766527.9497902
+  },
+  "multi-scale computer-aided design and photo-controlled macromolecular synthesis boosting uranium harvesting from seawater": {
+    "text": "多尺度计算机辅助设计和光控大分子合成促进海水铀收获",
+    "ts": 1781773992.844849
+  },
+  "developing materials for uranium harvesting from seawater with high adsorption capacity remains challenging. here, the authors develop a new protocol, by combining multi-scale computational simulations with the pet-raft polymerization, for rational design and precise synthesis of block copolymers with optimal architectures and atomic economy, achieving a capacity of 11.4 mg/g within 28 days.": {
+    "text": "开发具有高吸附能力的海水铀收获材料仍然具有挑战性。 在这里，作者开发了一个新的协议，通过将多尺度计算模拟与PET-RAFT聚合相结合，合理设计和精确合成具有最佳结构和原子经济性的嵌段共聚物，在28天内达到11.4毫克/克的容量。",
+    "ts": 1781773993.1311302
+  },
+  "computer-aided design and 3-dimensional artificial/convolutional neural network for digital partial dental crown synthesis and validation": {
+    "text": "用于数字部分牙冠合成和验证的计算机辅助设计和三维人工/卷积神经网络",
+    "ts": 1781773993.6201658
+  },
+  "the oblique triangle configuration of three parallel screws for femoral neck fracture fixation using computer-aided design modules": {
+    "text": "利用计算机辅助设计模块进行股骨颈骨折固定的三根平行螺钉的斜三角构型",
+    "ts": 1781773994.1274166
+  },
+  "retrobiocat as a computer-aided synthesis planning tool for biocatalytic reactions and cascades": {
+    "text": "RetroBioCat作为生物催化反应和级联的计算机辅助合成规划工具",
+    "ts": 1781773997.1963003
+  },
+  "biocatalytic methods are lacking in current computer-aided synthesis planning tools. now, retrobiocat allows computer-aided design of biocatalytic cascades for organic synthesis and synthetic biology. the program was validated using reported cascades and is freely available at retrobiocat.com.": {
+    "text": "目前的计算机辅助合成规划工具缺乏生物催化方法。 现在，RetroBioCat允许计算机辅助设计用于有机合成和合成生物学的生物催化级联。 该程序使用报告的级联进行了验证，并可在retrobiocat.com...",
+    "ts": 1781773997.7669964
+  },
+  "integrated computer-aided engineering and design for dna assemblies": {
+    "text": "DNA组装的集成计算机辅助工程与设计",
+    "ts": 1781773998.2150793
+  },
+  "an approach integrating molecular dynamics-based computer-aided engineering with computer-aided design allows for the rapid construction of large three-dimensional dna assemblies and control over their geometry, mechanics and dynamics.": {
+    "text": "将基于分子动力学的计算机辅助工程与计算机辅助设计相结合的方法允许快速构建大型三维DNA组件并控制其几何形状，力学和动力学。",
+    "ts": 1781773998.7275329
+  },
+  "rna origami design tools enable cotranscriptional folding of kilobase-sized nanoscaffolds": {
+    "text": "RNA折纸设计工具可实现千碱基大小的纳米颗粒的共转录折叠",
+    "ts": 1781774004.2642167
+  },
+  "rna origami can be used for the modular design of rna nanoscaffolds but can be challenging to design. newly developed computer-aided design software has now been shown to improve the folding yield of kilobase-sized rna origami. these structures fold from a single strand during transcription by an rna polymerase, and are able to position small molecules and protein components with nanoscale precision.": {
+    "text": "RNA折纸可用于RNA纳米支架的模块化设计，但设计具有挑战性。 新开发的计算机辅助设计软件现在已被证明可以提高千碱基大小的RNA折纸的折叠产量。 这些结构在RNA聚合酶转录过程中从单链折叠，并且能够以纳米级精度定位小分子和蛋白质组分。",
+    "ts": 1781774004.8159888
+  },
+  "predicting synthetic viability": {
+    "text": "预测合成可行性",
+    "ts": 1781774005.3413074
+  },
+  "retrosynthesis has served as a playground for computer-aided design for many decades. computer-aided methods are usually predicated on human-expert rules or learning algorithms that extract the rules from literature data. now, an approach that bridges the gap between these computer-driven methods and the traditional, intuition-driven, ‘chalk board’ retrosynthetic methods is reported.": {
+    "text": "几十年来，Retrosynthesis一直是计算机辅助设计的游乐场。 计算机辅助方法通常基于人类专家规则或从文献数据中提取规则的学习算法。 现在，报道了一种弥合这些计算机驱动方法和传统的直觉驱动的\"粉笔板\"回溯合成方法之间差距的方法。",
+    "ts": 1781774005.8441784
+  },
+  "differentiable visual computing for inverse problems and machine learning": {
+    "text": "逆问题和机器学习的可微视觉计算",
+    "ts": 1781774011.6741781
+  },
+  "traditionally, 3d graphics involves numerical methods for physical and virtual simulations of real-world scenes. spielberg et al. review how deep learning enables differentiable visual computing, which determines how graphics outputs change when the environment changes, with applications in areas such as computer-aided design, manufacturing and robotics.": {
+    "text": "传统上，3D图形涉及用于真实世界场景的物理和虚拟模拟的数值方法。 斯皮尔伯格等人。 通过计算机辅助设计、制造和机器人等领域的应用，回顾深度学习如何实现可微的视觉计算，这决定了图形输出在环境变化时的变化。",
+    "ts": 1781774012.786588
+  },
+  "cad we share? publishing reproducible microscope hardware": {
+    "text": "我们分享的CAD？ 出版可再现的显微镜硬件",
+    "ts": 1781774018.7795427
+  },
+  "here we discuss barriers to reproducibility in regard to microscopes and related hardware, along with best practices for sharing novel designs created using computer-aided design (cad). we hope to start a fruitful community discussion on how instrument development, especially in microscopy, can become more open and reproducible, ultimately leading to better, more trustworthy science.": {
+    "text": "在这里，我们讨论了显微镜和相关硬件的可重复性障碍，以及共享使用计算机辅助设计（CAD）创建的新颖设计的最佳实践。 我们希望开始一个富有成效的社区讨论如何仪器开发，特别是在显微镜，可以变得更加开放和可重复，最终导致更好，更值得信赖的科学。",
+    "ts": 1781774019.364474
+  },
+  "single-shot 3d imaging with point cloud projection based on metadevice": {
+    "text": "基于metadevice的点云投影单次三维成像",
+    "ts": 1781774222.173124
+  },
+  "the authors present a single-shot 3d imaging approach utilizing carefully designed point clouds projection based on a metasurface device. they show submillimeter depth accuracy and demonstrate the potential for hand gesture detection.": {
+    "text": "作者提出了一种利用基于元表面设备精心设计的点云投影的单次三维成像方法。 它们显示了亚毫米级的深度精度，并展示了手势检测的潜力。",
+    "ts": 1781774223.7559423
+  },
+  "poca: a software platform for point cloud data visualization and quantification": {
+    "text": "Poca：点云数据可视化和量化的软件平台",
+    "ts": 1781774227.8915684
+  },
+  "adaptive deep learning-based neighborhood search method for point cloud": {
+    "text": "基于自适应深度学习的点云邻域搜索方法",
+    "ts": 1781774228.152249
+  },
+  "arch dam point cloud segmentation based on deep feature learning and normal vector data optimization": {
+    "text": "基于深度特征学习和法向量数据优化的拱坝点云分割",
+    "ts": 1781774238.8410137
+  },
+  "ganet: graph attention based terracotta warriors point cloud completion network": {
+    "text": "基于图关注的兵马俑点云完成网络",
+    "ts": 1781774239.354193
+  },
+  "a novel method for estimating the atmospheric turbulence vertical structure using coherent doppler wind lidar data from cone scanning": {
+    "text": "一种利用锥体扫描相干多普勒风激光雷达数据估计大气湍流垂直结构的新方法",
+    "ts": 1781775142.021112
+  },
+  "an adaptive confidence-driven framework for real-time lidar and visual data fusion in autonomous aerial vehicle landing site assessment": {
+    "text": "自动飞行器着陆点评估中实时激光雷达和视觉数据融合的自适应置信驱动框架",
+    "ts": 1781775143.0663812
+  },
+  "flash lidar for underwater cultural heritage mapping": {
+    "text": "用于水下文化遗产测绘的闪光激光雷达",
+    "ts": 1781775143.5275567
+  },
+  "thermal light with enhanced oscillating bunching in field-tested photon-counting lidar": {
+    "text": "在现场测试的光子计数激光雷达中增强振荡束的热光",
+    "ts": 1781775146.0913062
+  },
+  "a continuous and non-modulated light source with oscillating second-order correlation enables lidar measurements with infinite range and picosecond accuracy.": {
+    "text": "具有振荡二阶相关性的连续和非调制光源可实现无限范围和皮秒精度的激光雷达测量。",
+    "ts": 1781775146.4202025
+  },
+  "imaging hidden objects with consumer lidar via motion-induced sampling": {
+    "text": "使用消费者激光雷达通过运动感应采样对隐藏物体进行成像",
+    "ts": 1781775147.0053535
+  },
+  "researchers enable hidden-object imaging on consumer lidar by fusing multiple frames with a motion-based model, achieving three-dimensional reconstruction, tracking and localization using low-cost, off-the-shelf smartphone sensors.": {
+    "text": "研究人员通过将多个帧与基于运动的模型融合，在消费激光雷达上实现隐藏对象成像，使用低成本的现成智能手机传感器实现三维重建，跟踪和定位。",
+    "ts": 1781775149.3783908
+  },
+  "author correction: requirements for next-generation integrated photonic fmcw lidar sources": {
+    "text": "作者更正：下一代集成光子FMCW激光雷达源的要求",
+    "ts": 1781775149.9312036
+  },
+  "integrated bionic lidar for adaptive 4d machine vision": {
+    "text": "用于自适应4d机器视觉的集成仿生激光雷达",
+    "ts": 1781775150.2943938
+  },
+  "inspired by the human eye’s dynamic focusing, this work demonstrates an integrated bionic lidar that achieves energy-efficient, adaptive 4d imaging, offering a compact and scalable path toward intelligent machine vision.": {
+    "text": "受人眼动态聚焦的启发，这项工作展示了一个集成的仿生激光雷达，实现了节能，自适应4d成像，提供了一个紧凑和可扩展的智能机器视觉路径。",
+    "ts": 1781775151.0939293
+  },
+  "super-dense point clouds acquired by an ultralight 10 g solid-state single photon lidar": {
+    "text": "超轻型10g固态单光子激光雷达获得的超密集点云",
+    "ts": 1781775151.9282246
+  },
+  "single-shot ranging enabled by single-photon detection allows dense point clouds to be acquired with greatly reduced laser pulse energy, while enhancing geometrical fidelity through the improved temporal resolution of devices in an ultralight lidar.": {
+    "text": "通过单光子探测实现的单次测距允许以大大减少的激光脉冲能量获得密集的点云，同时通过超轻型激光雷达中设备的改进时间分辨率提高几何保真度。",
+    "ts": 1781775152.2920291
+  },
+  "multi-line lidar 3d construction environment modeling and bim consistency update method for digital twins": {
+    "text": "数字孪生体的多线激光雷达三维施工环境建模及BIM一致性更新方法",
+    "ts": 1781775154.267009
+  },
+  "spectrally encoded parallel lidar driven by super-bunching light": {
+    "text": "由超束光驱动的光谱编码并行激光雷达",
+    "ts": 1781775156.1674478
+  },
+  "the authors leverage a super-bunching light to develop a spectrally encoded parallel lidar that achieves crosstalk-free optical channel division and supports effective long-range detection beyond conventional pulse-period limitations without requiring additional encoding or decoding.": {
+    "text": "作者利用超束光开发了一种光谱编码并行激光雷达，该激光雷达实现了无串扰光信道划分，并支持有效的远程检测，而无需额外的编码或解码。",
+    "ts": 1781775156.489582
+  },
+  "large-scale medieval urbanism traced by uav–lidar in highland central asia": {
+    "text": "无人机–激光雷达在中亚高地追踪的大规模中世纪城市主义",
+    "ts": 1781775157.0812805
+  },
+  "pairing of very-high-resolution surface modelling with semiautomated feature detection produces a detailed plan of monumental fortifications and architecture spanning 120 ha at tugunbulak, uzbekistan, demonstrating one of the largest highland urban constellations in premodern central asia.": {
+    "text": "在乌兹别克斯坦图贡布拉克，非常高分辨率的表面建模与半自动特征检测相结合，形成了一个横跨120公顷的巨大防御工事和建筑的详细计划，展示了前现代中亚最大的高原城市星座之一。",
+    "ts": 1781775157.8731835
+  },
+  "slope inspection under dense vegetation using lidar-based quadrotors": {
+    "text": "利用基于激光雷达的四旋翼对茂密植被下的边坡进行检测",
+    "ts": 1781775158.2561407
+  },
+  "slope inspection is crucial for preventing landslide hazards. in this work, authors develop a lidar-based quadrotor with assisted obstacle avoidance, achieving efficient slope inspection under dense vegetation.": {
+    "text": "边坡检查对于防止山体滑坡危害至关重要。 在这项工作中，作者开发了一种基于激光雷达的四旋翼辅助避障，实现了茂密植被下的高效边坡检测。",
+    "ts": 1781775159.55103
+  },
+  "moving event detection from lidar point streams": {
+    "text": "从激光雷达点流移动事件检测",
+    "ts": 1781775159.856592
+  },
+  "timely detection of moving events in a scene plays a vital role in autonomous robots. in this work, authors develop a method to detect moving events from lidar points, achieving a temporal resolution in the order of microseconds.": {
+    "text": "及时检测场景中的移动事件在自主机器人中起着至关重要的作用。 在这项工作中，作者开发了一种方法来检测激光雷达点的移动事件，从而实现微秒量级的时间分辨率。",
+    "ts": 1781775161.1177976
+  },
+  "single soliton microcomb combined with optical phased array for parallel fmcw lidar": {
+    "text": "单孤子microcomb结合光学相控阵用于并行FMCW激光雷达",
+    "ts": 1781775161.447193
+  },
+  "the massive data stream and fast processing capability is essential for light detection and ranging (lidar). here the authors demonstrate a silicon integrated optical phased array combined with optical frequency microcomb for parallel lidar system.": {
+    "text": "海量数据流和快速处理能力对于光探测和测距(LiDAR)至关重要。 在这里，作者演示了一个硅集成光学相控阵，并结合光频微库并行激光雷达系统。",
+    "ts": 1781775162.0367541
+  },
+  "evaluation of lidar devices and data to conduct terrestrial surveys in favelas": {
+    "text": "在贫民窟进行地面调查的激光雷达装置和数据评估",
+    "ts": 1781775162.5819788
+  },
+  "underestimated accelerated antarctic phytoplankton net primary production in winter over past decade from spaceborne lidar": {
+    "text": "被低估的加速南极浮游植物净初级生产在冬季在过去十年从太空载激光雷达",
+    "ts": 1781775163.0065544
+  },
+  "the antarctic winter phytoplankton production is experiencing an underestimated acceleration based on the spaceborne lidar. this trend is linked to the declining sea ice, highlighting the southern ocean’s escalating role in the global carbon cycle.": {
+    "text": "南极冬季浮游植物的生产正在经历基于航天激光雷达的低估加速。 这一趋势与海冰下降有关，突出了南大洋在全球碳循环中的不断升级的作用。",
+    "ts": 1781775163.7333992
+  },
+  "antireflective vertical-cavity surface-emitting laser for lidar": {
+    "text": "激光雷达用抗反射垂直腔面发射激光器",
+    "ts": 1781775165.3537915
+  },
+  "the authors showcase an innovative anti-reflective vertical-cavity surface-emitting laser (ar-vcsel) that achieves low divergence and maintains a single-mode lasing. the 6-junction ar-vcsel array demonstrates low divergence from 8° to 16° (d86) and tripled brightness compared to conventional counterparts. the ar-vcsel offers an excellent avenue for long-distance lidars.": {
+    "text": "作者展示了一种创新的抗反射垂直腔表面发射激光器（AR-VCSEL），它实现了低发散并保持单模激射。 与传统的AR-VCSEL阵列相比，6结AR-VCSEL阵列在8°至16°(D86)范围内具有较低的发散度和三倍的亮度。 AR-VCSEL为长距离激光雷达提供了绝佳的途径。",
+    "ts": 1781775165.80817
+  },
+  "publisher correction: moving event detection from lidar point streams": {
+    "text": "发布者更正：从激光雷达点流移动事件检测",
+    "ts": 1781775166.2344313
+  },
+  "photonic-electronic integrated circuit-based coherent lidar engine": {
+    "text": "基于光子-电子集成电路的相干激光雷达引擎",
+    "ts": 1781775166.7053087
+  },
+  "the researchers showcase a photonic-electronic fmcw lidar source composed of a micro-electronic based high-voltage arbitrary waveform generator, a photonic circuit-based tunable vernier laser with piezoelectric actuators, and an erbium-doped waveguide amplifier.": {
+    "text": "研究人员展示了一种光子-电子FMCW激光雷达源，由基于微电子的高压任意波形发生器，具有压电致动器的基于光子电路的可调谐游标灯激光器和掺铒波",
+    "ts": 1781775167.3957179
+  },
+  "characterizing the structural complexity of the earth’s forests with spaceborne lidar": {
+    "text": "利用星载激光雷达表征地球森林的结构复杂性",
+    "ts": 1781775167.9264
+  },
+  "forest structural complexity plays a crucial role in ecosystem functioning, influencing factors like light, nutrient cycling, and biodiversity. here, a global map of 3d canopy complexity modeled from spaceborne lidar reveals that highly complex forests are concentrated in the tropics, with significant variations observed across biomes.": {
+    "text": "森林结构复杂性在生态系统功能中起着至关重要的作用，影响光照、养分循环和生物多样性等因素。 在这里，从空载激光雷达建模的3d冠层复杂性的全球地图揭示了高度复杂的森林集中在热带地区，在生物群落中观察到显着变化。",
+    "ts": 1781775168.4422636
+  },
+  "using space lidar to infer bubble cloud depth on a global scale": {
+    "text": "使用太空激光雷达在全球范围内推断气泡云深度",
+    "ts": 1781775168.926065
+  },
+  "an open dataset for individual tree detection in uav lidar point clouds and rgb orthophotos in dense mixed forests": {
+    "text": "无人机激光雷达点云和密集混交林RGB正射影像中单个树检测的开放数据集",
+    "ts": 1781775171.809679
+  },
+  "the estimation of the horizontal parameters of gravity waves by the monostatic rayleigh lidar": {
+    "text": "单稳态瑞利激光雷达对重力波水平参数的估计",
+    "ts": 1781775172.2127073
+  },
+  "research on imu-lidar collaborative positioning method for unmanned mine truck under weak gnss conditions": {
+    "text": "弱GNSS条件下无人矿车IMU-LiDAR协同定位方法研究",
+    "ts": 1781775172.5811975
+  },
+  "2d grid map creation based on rgbd-camera and lidar data": {
+    "text": "基于RGBD-camera和LiDAR数据的二维网格地图创建",
+    "ts": 1781775173.1994722
+  },
+  "requirements for next-generation integrated photonic fmcw lidar sources": {
+    "text": "下一代集成光子FMCW激光雷达源的要求",
+    "ts": 1781775173.761136
+  },
+  "we introduce a framework for the design of photonic integrated laser sources for fmcw lidar, evaluating trade-offs in key laser metrics such as linewidth, chirp linearity and rate, based on laser-system co-design metrics. we review the main performance requirements for mid-range applications, with the goal of guiding ongoing research and commercial development.": {
+    "text": "我们介绍了fmcw激光雷达光子集成激光源的设计框架，基于激光系统协同设计指标评估关键激光指标（如线宽，线性调频率和速率）的权衡。 我们审查了中端应用的主要性能要求，目标是指导正在进行的研究和商业开发。",
+    "ts": 1781775174.2134902
+  },
+  "lidar and cameras in autonomous driving": {
+    "text": "自动驾驶中的激光雷达和摄像头",
+    "ts": 1781775174.658991
+  },
+  "autonomous vehicles rely on both lidar and cameras for perception, with each technology offering unique advantages — cameras provide rich contextual information, whereas lidar delivers precise depth data. understanding their trade-offs is crucial for creating reliable and efficient autonomous vehicles.": {
+    "text": "自动驾驶汽车依靠激光雷达和摄像头进行感知，每种技术都具有独特的优势--摄像头提供丰富的上下文信息，而激光雷达则提供精确的深度数据。 了解他们的权衡对于创造可靠和高效的自动驾驶汽车至关重要。",
+    "ts": 1781775176.0710816
+  },
+  "a long-range lidar–camera extrinsic calibration method for rail transit": {
+    "text": "一种轨道交通远程激光雷达-摄像机外标定方法",
+    "ts": 1781775176.4343297
+  },
+  "research on 3d lidar outdoor slam algorithm based on lidar/imu tight coupling": {
+    "text": "基于LiDAR/IMU紧耦合的3d LiDAR室外SLAM算法研究",
+    "ts": 1781775176.9319184
+  },
+  "post-fire lidar dataset and 3d reconstruction of las médulas world heritage cultural landscape (nw spain)": {
+    "text": "Las Médulas世界遗产文化景观的火灾后激光雷达数据集和3D重建（西班牙西北部）",
+    "ts": 1781775178.4299054
+  },
+  "expanding forest research with terrestrial lidar technology": {
+    "text": "利用地面激光雷达技术扩大森林研究",
+    "ts": 1781775178.8885868
+  },
+  "this review highlights how terrestrial laser scanning is transforming forest research by enabling highly detailed 3d measurements of trees, supporting applications in forest ecology, carbon monitoring, and biodiversity assessment.": {
+    "text": "这篇综述强调了陆地激光扫描如何通过对树木进行高度详细的三维测量来改变森林研究，支持森林生态学，碳监测和生物多样性评估中的应用。",
+    "ts": 1781775181.6752198
+  },
+  "pickamoo: lidar-enhanced mask r-cnn segmentation for precision weight estimation in dairy cattle using smartphone imaging": {
+    "text": "PickAMoo：激光雷达增强掩模R-CNN分割，用于使用智能手机成像精确估计奶牛体重",
+    "ts": 1781775182.2404985
+  },
+  "crfusion: a novel lidar-camera fusion network for bev map construction": {
+    "text": "CRFusion：一种用于BEV地图构建的新型激光雷达-相机融合网络",
+    "ts": 1781775182.7222328
+  },
+  "lidar-inertial slam method integrated with visual qr codes for indoor mobile robots": {
+    "text": "室内移动机器人视觉QR码集成的激光雷达惯性SLAM方法",
+    "ts": 1781775184.5730958
+  },
+  "cross-dataset late fusion of camera–lidar and radar models for object detection": {
+    "text": "用于目标检测的相机-激光雷达和雷达模型的跨数据集后期融合",
+    "ts": 1781775185.0422938
+  },
+  "visual perception of wind hazards using cycloidal scanning lidar system": {
+    "text": "利用摆线扫描激光雷达系统对风危害的视觉感知",
+    "ts": 1781775185.4352403
+  },
+  "evolution of laser technology for automotive lidar, an industrial viewpoint": {
+    "text": "汽车激光雷达激光技术的发展--工业观点",
+    "ts": 1781775186.1180758
+  },
+  "liang et al. present an industrial perspective on the evolving landscape of laser technology used in advanced lidar systems. the authors discuss recent trends, practical considerations within the industry, current challenges, and potential solutions, explicitly focusing on vcsel/ar-vcsel-based technologies and their strong potential for commercial lidar applications.": {
+    "text": "梁等人。 介绍先进激光雷达系统中使用的激光技术不断发展的行业前景。 作者讨论了最近的趋势、行业内的实际考虑、当前的挑战和潜在的解决方案，明确地关注了基于VCSEL/AR-VCSEL的技术及其在商业激光雷达应用中的强大潜力。",
+    "ts": 1781775186.9616463
+  },
+  "airborne blue lidar reveals the ocean’s hidden biological engine in the south china sea": {
+    "text": "机载蓝色激光雷达揭示了南海隐藏的海洋生物引擎",
+    "ts": 1781775187.7127757
+  },
+  "an airborne blue lidar system, utilising a deep-penetrating blue laser (486 nm) and a hybrid detector can produce high-resolution profiles of chlorophyll architecture down to 100 meters depth, according to lidar campaigns in the south china sea.": {
+    "text": "根据南海激光雷达活动，利用深穿透蓝色激光（486nm）和混合探测器的机载蓝色激光雷达系统可以产生100米深的叶绿素结构的高分辨率轮廓。",
+    "ts": 1781775188.3211596
+  },
+  "target-less registration of uav-lidar point clouds based on graph matching of tree locations in forest environments": {
+    "text": "基于森林环境树木位置图匹配的无人机激光雷达点云无目标配准",
+    "ts": 1781775189.138209
+  },
+  "digital documentation and virtual representation of built heritage using terrestrial lidar": {
+    "text": "使用地面激光雷达对建筑遗产进行数字文档和虚拟表示",
+    "ts": 1781775189.4464622
+  },
+  "dynamically documenting archaeological excavations based on a portable lidar-camera mapping system: the wuwangdun full-process recording example": {
+    "text": "基于便携式激光雷达相机测绘系统的考古发掘动态记录：吴王墩全过程记录示例",
+    "ts": 1781775190.0682392
+  },
+  "spatially divided outlier removal for lidar de-noising in adverse weather conditions": {
+    "text": "在恶劣天气条件下，激光雷达除噪的空间分割异常值去除",
+    "ts": 1781775190.4501858
+  },
+  "high-resolution topographic surveying and change detection with the iphone lidar": {
+    "text": "使用iPhone激光雷达进行高分辨率地形测量和变化检测",
+    "ts": 1781775190.9273357
+  },
+  "this protocol describes the use of iphone lidar to generate high-resolution 3d models for topographic surveying and to measure their changes over time. the protocol simplifies the use of the iphone lidar sensor, making it accessible to non-experts.": {
+    "text": "该协议描述了使用iPhone激光雷达生成高分辨率3d模型进行地形测量，并测量其随时间的变化。 该协议简化了iPhone激光雷达传感器的使用，使非专家可以访问。",
+    "ts": 1781775191.6680624
+  },
+  "sv-transfusion for lidar 3d object detection with sparse voxel–query interaction": {
+    "text": "Sv–基于稀疏体素-查询交互的激光雷达3d目标检测输血",
+    "ts": 1781775192.0723903
+  },
+  "anchor-guided multi-view fuzzy clustering for hyperspectral and lidar images": {
+    "text": "锚点引导的高光谱和激光雷达图像多视点模糊聚类",
+    "ts": 1781775193.130364
+  },
+  "uav photogrammetry and lidar integration for high-fidelity 3d campus mapping at kfupm": {
+    "text": "KFUPM无人机摄影测量与激光雷达集成，实现高保真3d校园测绘",
+    "ts": 1781775193.4012594
+  },
+  "robust place recognition under illumination changes using pseudo-lidar from omnidirectional images": {
+    "text": "利用全向图像的伪激光雷达在照明变化下进行鲁棒的位置识别",
+    "ts": 1781775194.0243995
+  },
+  "post-transcriptional modular synthetic receptors": {
+    "text": "转录后模块化合成受体",
+    "ts": 1781775194.6314764
+  },
+  "zhang, mille-fragoso and colleagues developed a synthetic receptor platform named lidar (ligand-induced dimerization-activating rna editing), which enables ligand-responsive gene regulation without the need of dna promoters and is, thus, compatible with mrna delivery.": {
+    "text": "Zhang，Mille-Fragoso及其同事开发了一种名为LIDAR（配体诱导的二聚化激活RNA编辑）的合成受体平台，该平台可以在不需要DNA启动子的情况下实现配体响应性基因调控，",
+    "ts": 1781775195.247645
+  },
+  "anti-interference circularly polarized lidar for ocean detection": {
+    "text": "用于海洋探测的抗干扰圆极化激光雷达",
+    "ts": 1781775196.4910316
+  },
+  "solar background and multiple scattering degrade the profiling depth and ocean-color parameter retrieval of ocean lidar. our anti-interference circularly polarized lidar effectively suppresses these sources of interference and improves the detection performance, highlighting its potential for diurnal ocean remote sensing.": {
+    "text": "太阳背景和多次散射降低了海洋激光雷达的剖面深度和海洋颜色参数检索. 我们的抗干扰圆极化激光雷达有效地抑制了这些干扰源，提高了探测性能，突出了其在昼夜海洋遥感方面的潜力。",
+    "ts": 1781775197.155622
+  },
+  "unveiling the internal structures of informal settlements through ai-driven automated segmentation of lidar data": {
+    "text": "通过人工智能驱动的激光雷达数据自动分割揭示非正式住区的内部结构",
+    "ts": 1781775202.8920133
+  },
+  "eldgg: an end-to-end lidar-dynamic-guided gan for hyperspectral image hierarchical reconstruction and classification": {
+    "text": "用于高光谱图像分层重建和分类的端到端激光雷达动态引导GAN",
+    "ts": 1781775203.2226124
+  },
+  "natural forest expansion is a larger carbon sink than secondary forests in moist tropics": {
+    "text": "天然林扩张是比潮湿热带地区次生林更大的碳汇",
+    "ts": 1781775203.8654149
+  },
+  "natural expansion of tropical moist forests sequesters more above-ground carbon than post-deforestation secondary forest regrowth, according to satellite-derived forest cover change and lidar-derived biomass estimates.": {
+    "text": "根据卫星衍生的森林复盖变化和激光雷达衍生的生物量估计，热带潮湿森林的自然扩张比砍伐森林后次生林再生长更多地隔离地面碳。",
+    "ts": 1781775205.1061406
+  },
+  "machine learning-based retrieval of aerosol size and hygroscopicity using horizontal scanning lidar and pm data": {
+    "text": "利用水平扫描激光雷达和PM数据进行基于机器学习的气溶胶大小和吸湿性检索",
+    "ts": 1781775207.4030795
+  },
+  "a machine learning paradigm for necessary observations to reduce uncertainties in aerosol climate forcing": {
+    "text": "减少气溶胶气候强迫不确定性的必要观测的机器学习范式",
+    "ts": 1781775209.4104586
+  },
+  "aerosol properties are predicted with unprecedented accuracy by machine learning algorithms using only lidar observations and reanalysis data as predictors.": {
+    "text": "仅使用激光雷达观测和再分析数据作为预测变量，机器学习算法能够以前所未有的精度预测气溶胶特性。",
+    "ts": 1781775211.0605447
+  },
+  "lidar reveals distinct insect daily activity and diversity between habitats": {
+    "text": "激光雷达揭示了不同的昆虫日常活动和栖息地之间的多样性",
+    "ts": 1781775211.4416652
+  },
+  "estimate the volume of residual frozen coal in railway carriage using a rotating lidar": {
+    "text": "利用旋转激光雷达估算铁路车厢内残余冻煤的体积",
+    "ts": 1781775211.8801336
+  },
+  "comparative analysis of sandy beach and foredune geomorphic change measurements from apple lidar and small-unoccupied aerial systems": {
+    "text": "苹果激光雷达和小空空系统对沙滩和前船地貌变化测量的比较分析",
+    "ts": 1781775212.4110377
+  },
+  "depth of rainfall induced landslides revealed by dem of difference analysis using airborne lidar data in igneous terrains": {
+    "text": "利用机载激光雷达数据在火成岩地形中进行差异分析显示降雨诱发山体滑坡的深度",
+    "ts": 1781775212.9008722
+  },
+  "a dual-mode lidar system enabled by mechanically tunable hybrid cascaded metasurfaces": {
+    "text": "利用机械可调谐混合级联元表面实现的双模激光雷达系统",
+    "ts": 1781775214.828184
+  },
+  "hybrid cascaded metasurfaces enable a dual-mode lidar system that integrates beam array scanning and flash illuminating modes for adaptive and efficient 3d sensing.": {
+    "text": "混合级联元表面使双模激光雷达系统集成了光束阵列扫描和闪光照明模式，以实现自适应和高效的3D传感。",
+    "ts": 1781775215.1864192
+  },
+  "predicting the co-invasion of two asteraceae plant genera in post-mining landscapes using satellite remote sensing and airborne lidar": {
+    "text": "利用卫星遥感和机载激光雷达预测两个菊科植物属在采矿后景观中的共同入侵",
+    "ts": 1781775216.0630085
+  },
+  "assessing the potential of multi-seasonal sentinel-2 satellite imagery combined with airborne lidar for urban tree species identification": {
+    "text": "评估多季节哨兵-2卫星图像结合机载激光雷达进行城市树种识别的潜力",
+    "ts": 1781775216.4055572
+  },
+  "integrating colored lidar and yolo semantic segmentation for design feature extraction in chinese ancient architecture": {
+    "text": "集成彩色激光雷达和YOLO语义分割在中国古建筑中的设计特征提取",
+    "ts": 1781775216.855579
+  },
+  "stratification of insect diversity and daily activity patterns in the west african virgin forest taï assessed by entomological lidar": {
+    "text": "昆虫学激光雷达评估西非原始森林中昆虫多样性和日常活动模式的分层",
+    "ts": 1781775217.4333158
+  },
+  "segmenting ancient cemeteries under forests using synthesized lidar-derived data and deep convolutional neural network": {
+    "text": "利用合成激光雷达数据和深度卷积神经网络对林下古坟场进行分割",
+    "ts": 1781775218.2220526
+  },
+  "noise-tolerant lidar approaching the standard quantum-limited precision": {
+    "text": "接近标准量子限制精度的抗噪声激光雷达",
+    "ts": 1781775218.6453307
+  },
+  "a noise-tolerant lidar approaching the standard quantum-limited precision through photon-number resolving detection and active photon-number filter.": {
+    "text": "一种通过光子数分辨检测和有源光子数滤波器接近标准量子限精度的抗噪声激光雷达。",
+    "ts": 1781775219.5462487
+  },
+  "gaussian decomposition method for full waveform data of lidar base on neural network": {
+    "text": "基于神经网络的激光雷达全波形数据高斯分解方法",
+    "ts": 1781775219.9489944
+  },
+  "utilizing uav and orthophoto data with bathymetric lidar in google earth engine for coastal cliff degradation assessment": {
+    "text": "利用无人机和正射影像数据与谷歌地球引擎中的测深激光雷达进行沿海悬崖退化评估",
+    "ts": 1781775220.8595693
+  },
+  "observation of kelvin–helmholtz billows in the marine atmospheric boundary layer by a ship-borne doppler wind lidar": {
+    "text": "舰载多普勒测风激光雷达观测海洋大气边界层开尔文-亥姆霍兹巨浪",
+    "ts": 1781775221.9262176
+  },
+  "optimization of structural reinforcement assessment for architectural heritage digital twins based on lidar and multi-source remote sensing": {
+    "text": "基于激光雷达和多源遥感的建筑遗产数字孪生结构加固评估优化",
+    "ts": 1781775222.5656297
+  },
+  "research on denoising method based on temperature and humidity profile lidar": {
+    "text": "基于温湿度剖面激光雷达的去噪方法研究",
+    "ts": 1781775225.724197
+  },
+  "simulation and analysis of the co2range-resolved differential absorption lidar system at 2 μm": {
+    "text": "2μm的CO2range分辨差分吸收激光雷达系统的模拟与分析",
+    "ts": 1781775226.0660374
+  },
+  "decentralized fault-tolerant control of multi-mobile robot system addressing lidar sensor faults": {
+    "text": "多移动机器人系统解决激光雷达传感器故障的分散容错控制",
+    "ts": 1781775228.5937912
+  },
+  "eidu-net: edge-preserved inception densegcn u-net for lidar point cloud segmentation": {
+    "text": "EIDU-Net:用于激光雷达点云分割的edge-preserved inception DenseGCN U-Net",
+    "ts": 1781775228.9418285
+  },
+  "a singular, broadly-applicable model for estimating on- and off-path walking travel rates using airborne lidar data": {
+    "text": "使用机载激光雷达数据估计在路上和在路上行走的旅行率的单一的、广泛适用的模型",
+    "ts": 1781775229.5260398
+  },
+  "combining geometrical and intensity information to recognize vehicles from super-high density uav-lidar point clouds": {
+    "text": "结合几何和强度信息从超高密度无人机-激光雷达点云中识别车辆",
+    "ts": 1781775230.353257
+  },
+  "quantum-secured lidar with gaussian modulated coherent states": {
+    "text": "具有高斯调制相干态的量子安全激光雷达",
+    "ts": 1781775232.2661402
+  },
+  "time division multiplexing based multi-spectral semantic camera for lidar applications": {
+    "text": "用于激光雷达应用的基于时分复用的多光谱语义相机",
+    "ts": 1781775232.6521971
+  },
+  "deep learning-based prediction of plant height and crown area of vegetable crops using lidar point cloud": {
+    "text": "基于深度学习的激光雷达点云预测蔬菜作物株高和冠部面积",
+    "ts": 1781775233.04211
+  },
+  "multi-scale lidar measurements suggest miombo woodlands contain substantially more carbon than thought": {
+    "text": "多尺度激光雷达测量表明miombo林地含有比想象中更多的碳",
+    "ts": 1781775233.6244972
+  },
+  "the carbon stored in africa’s miombo woodlands may require a significant upward revision owing to the contribution from large trees, according to 3d multi-scale lidar measurements acquired from 50 kha of intact and degraded forests in mozambique.": {
+    "text": "根据从莫桑比克50kha完整和退化的森林中获得的3d多尺度激光雷达测量结果，由于大树的贡献，非洲miombo林地中储存的碳可能需要大幅向上修正。",
+    "ts": 1781775234.108772
+  },
+  "continuous adiabatic frequency conversion for fmcw-lidar": {
+    "text": "FMCW-LiDAR连续绝热变频",
+    "ts": 1781775234.6915205
+  },
+  "a single-photon lidar observes atmospheric clouds at decimeter scales: resolving droplet activation within cloud base": {
+    "text": "单光子激光雷达以分米尺度观察大气云：解决云基内液滴激活问题",
+    "ts": 1781775235.1455338
+  },
+  "enhancing surface drainage mapping in eastern canada with deep learning applied to lidar-derived elevation data": {
+    "text": "利用激光雷达高程数据的深入学习增强加拿大东部地表排水绘图",
+    "ts": 1781775235.6506007
+  },
+  "autonomous navigation and collision prediction of port channel based on computer vision and lidar": {
+    "text": "基于计算机视觉和激光雷达的港口航道自主导航与碰撞预测",
+    "ts": 1781775239.1288395
+  },
+  "integrated unmanned aerial vehicle-based lidar and rgb data for individual cattle growth monitoring in precision livestock farming": {
+    "text": "基于无人驾驶飞行器的激光雷达和RGB数据在精确畜牧业中用于个体牛生长监测",
+    "ts": 1781775239.7233503
+  },
+  "light detection and ranging of natural systems": {
+    "text": "自然系统的光探测和测距",
+    "ts": 1781775240.0731206
+  },
+  "light detection and ranging (lidar) is an active remote sensing technology that produces foundational geospatial datasets across natural systems. this primer introduces core lidar technological components, concepts and applications for assessment of vegetation, topography, bathymetry and glaciology. current methods, outlooks and considerations for acquiring and processing lidar data are introduced.": {
+    "text": "光探测和测距（lidar）是一种主动遥感技术，可在自然系统中生成基础地理空间数据集。 本入门介绍了激光雷达的核心技术组件、概念和应用，用于评估植被、地形、测深和冰川学。 介绍了当前获取和处理激光雷达数据的方法、前景和注意事项。",
+    "ts": 1781775240.8478348
+  },
+  "lidar-derived digital surface model of stromboli island updated to august 2023": {
+    "text": "激光雷达衍生的Stromboli岛数字表面模型更新至2023年8月",
+    "ts": 1781775241.1756368
+  },
+  "synergy of lidar and hyperspectral remote sensing: health status assessment of architectural heritage based on normal cloud theory and variable weight theory": {
+    "text": "激光雷达与高光谱遥感的协同效应：基于正常云理论和变重理论的建筑遗产健康状况评估",
+    "ts": 1781775241.761298
+  },
+  "semanticrail3d - a mobile lidar benchmark for semantic and instance segmentation of railway corridors": {
+    "text": "SemanticRail3D-用于铁路走廊语义和实例分割的移动激光雷达基准",
+    "ts": 1781775245.731398
+  },
+  "lidar-based topographic data for the coastline of port foster (deception island, antarctica)": {
+    "text": "基于激光雷达的福斯特港（南极洲欺骗岛）海岸线地形数据",
+    "ts": 1781775246.8567326
+  },
+  "a global product of 150-m urban building height based on spaceborne lidar": {
+    "text": "基于星载激光雷达的150米城市建筑高度全球产品",
+    "ts": 1781775247.2355707
+  },
+  "nine months of daily lidar, orthophotos and metocean data from the eroding soft cliff coast at happisburgh, uk": {
+    "text": "九个月的每日激光雷达，正射影像和MetOcean数据从侵蚀软悬崖海岸在Happisburgh，英国",
+    "ts": 1781775247.7532978
+  },
+  "neon-sd: a 30-m structural diversity product derived from the neon discrete-return lidar point cloud": {
+    "text": "NEON-SD：基于NEON离散返回激光雷达点云的30米结构多样性产品",
+    "ts": 1781775248.2273219
+  },
+  "photon-number-resolving detection enables single-photon lidar approaching the standard quantum limit": {
+    "text": "光子数分辨探测使单光子激光雷达接近标准量子极限",
+    "ts": 1781775249.8291614
+  },
+  "lidar-based reference aboveground biomass maps for tropical forests of south asia and central africa": {
+    "text": "基于激光雷达的南亚和中非热带森林地面生物量参考图",
+    "ts": 1781775250.4481673
+  },
+  "progress and prospects for lidar-oriented optical phased arrays based on photonic integrated circuits": {
+    "text": "基于光子集成电路的激光雷达定向光学相控阵的进展与展望",
+    "ts": 1781775252.3799913
+  },
+  "a large-scale coherent 4d imaging sensor": {
+    "text": "一种大规模相干4d成像传感器",
+    "ts": 1781775256.922066
+  },
+  "a 4d imaging architecture using a large-scale, coherent lidar focal plane array comprising more than 0.6 million photonic components and associated electronics integrated on-chip can obtain coherent images at high frame rates over useful distances.": {
+    "text": "使用包含超过0.6百万光子元件和相关电子集成在片上的大规模、相干激光雷达焦平面阵列的4d成像架构可以在有用距离上以高帧速率获得相干",
+    "ts": 1781775259.1162047
+  },
+  "an autonomous single-actuator uav with omnidirectional field of view, high agility, and collision resistance": {
+    "text": "一种全向视场、高敏捷性、抗碰撞的自主单执行机构无人机",
+    "ts": 1781775259.4989958
+  },
+  "the authors showcase a single actuator unmanned aerial vehicle (uav), named pulsar ii, that demonstrates full three dimensional maneuverability and natural self rotation, enabling omnidirectional lidar sensing and eliminating unobserved areas.": {
+    "text": "作者展示了一种名为PULSAR II的单执行器无人飞行器（UAV），它展示了全三维机动性和自然自旋转，实现了全向激光雷达传感并消除了未观察到的区域。",
+    "ts": 1781775259.9564033
+  },
+  "quantification of the radiative forcing of contrails embedded in cirrus clouds": {
+    "text": "卷云中埋藏的逆线辐射强迫的量化",
+    "ts": 1781775260.5353122
+  },
+  "this study presents a quantification of the global mean net radiative forcing of contrails in cirrus clouds equal to 5 mw m−2, obtained from matching aircraft positions with spaceborne lidar data. this suggests that such embedded contrails are a non-negligible part of aviation’s impact on climate.": {
+    "text": "这项研究提出了一个量化的全球平均净辐射强迫的海象云等于5mwm−2，从匹配飞机位置与航天激光雷达数据。 这表明，这种嵌入的禁忌是航空对气候影响的不可忽视的一部分。",
+    "ts": 1781775261.2263062
+  },
+  "dispersive fourier transform based dual-comb ranging": {
+    "text": "基于色散傅里叶变换的双梳测距",
+    "ts": 1781775261.540085
+  },
+  "here the authors develop a dispersive fourier transform (dft) based lidar method utilizing phase-locked vernier dual soliton laser combs and demonstrate improved precision in the measurements.": {
+    "text": "在这里，作者开发了一种基于色散傅立叶变换（DFT）的激光雷达方法，利用锁相游标器双孤子激光梳，并证明了测量精度的提高。",
+    "ts": 1781775262.126428
+  },
+  "development of a 3d tracking system for multiple marmosets under free-moving conditions": {
+    "text": "在自由移动条件下开发多只旱獭的三维跟踪系统",
+    "ts": 1781775264.0527227
+  },
+  "an automated behavior analysis system that can track multiple marmoset family members in three dimensions and capture social indicators such as grooming behavior and distance between individuals in the home cage has been developed using deep learning, cameras, and lidar.": {
+    "text": "利用深度学习、相机和激光雷达开发了一种自动化行为分析系统，该系统可以三维跟踪多个marmoset家族成员，并捕获家庭笼中个体之间的梳理行为和距离等社",
+    "ts": 1781775264.3784535
+  },
+  "interpretable semi-supervised clustering enables universal detection and intensity assessment of diverse aviation hazardous winds": {
+    "text": "可解释的半监督聚类可实现对各种航空危险风的普遍检测和强度评估",
+    "ts": 1781775264.998531
+  },
+  "the identification of aviation hazardous winds is crucial for flight safety, especially during take-off and landing. here, authors propose an interpretable semi-supervised clustering method to detect diverse hazardous winds from radar/lidar observations, integrating prior knowledge and probabilistic models.": {
+    "text": "航空危险风的识别对于飞行安全至关重要，特别是在起飞和着陆期间。 在这里，作者提出了一种可解释的半监督聚类方法，从雷达/激光雷达观测中检测各种危险风，结合先验知识和概率模型。",
+    "ts": 1781775266.0225859
+  },
+  "measurement of a lithium plume from the uncontrolled re-entry of a falcon 9 rocket": {
+    "text": "从猎鹰9号火箭不受控制的重新进入中测量锂羽流",
+    "ts": 1781775266.3564794
+  },
+  "a plume of pollutants in the upper atmosphere above germany is identified using lidar observations of lithium concentrations and can be traced back to the uncontrolled re-entry of a specific rocket launch through atmospheric modelling": {
+    "text": "使用lidar对锂浓度的观测来识别德国上方高层大气中的污染物羽流，并且可以通过大气建模追溯到特定火箭发射的不受控制的重新进入",
+    "ts": 1781775266.897988
+  },
+  "spectral-acoustic-coordinated astigmatic metalens for wide field-of-view and high spatiotemporal resolution 3d imaging": {
+    "text": "用于宽视场和高时空分辨率3d成像的光谱-声学协调散光金属透镜",
+    "ts": 1781775269.7376518
+  },
+  "this work presents a wide-fov, high-spatiotemporal-resolution lidar with astigmatic metalens (aml) coordinated spectral-acousto-optic scanning. a frame-wisepoint acquisition rate of 36.6 mhz and a fov of 102° are simultaneously achieved.": {
+    "text": "这项工作提出了一个宽视场，高时空分辨率激光雷达与散光金属透镜（AML）协调光谱声光扫描。 同时实现了36.6兆赫的帧间采集速率和102°的FOV.",
+    "ts": 1781775270.2820609
+  },
+  "characterizing the vertical structure of forests in the brazilian amazon": {
+    "text": "巴西亚马逊森林垂直结构的特征",
+    "ts": 1781775270.8193357
+  },
+  "vertical structure of forests in the brazilian amazon varies with secondary forest age and is affected by multiple disturbances, and forests in the region can be classified into 5 types, according to an airborne lidar dataset covering over 188,000 hectares.": {
+    "text": "巴西亚马逊地区森林的垂直结构随次生林年龄的变化而变化，并受到多种干扰的影响，根据复盖超过188,000公顷的机载激光雷达数据集，该地区的森林可",
+    "ts": 1781775271.232447
+  },
+  "surprisingly high-altitude silk road city mapped from the sky": {
+    "text": "令人惊讶的高空丝绸之路城市从天空映射",
+    "ts": 1781775275.3703446
+  },
+  "the lidar method for aerial archaeology identifies human-modified landscapes. detection of a massive urban settlement on a mountainous uzbekistan site challenges preconceptions about medieval urbanization high in central asia.": {
+    "text": "用于空中考古的激光雷达方法识别人类修改的景观。 在乌兹别克斯坦山区发现一个巨大的城市定居点，挑战了对中亚中世纪城市化的先入为主的看法。",
+    "ts": 1781775277.1399872
+  },
+  "1.79-ghz acquisition rate absolute distance measurement with lithium niobate electro-optic comb": {
+    "text": "采用铌酸锂电光梳进行1.79ghz采集速率绝对距离测量",
+    "ts": 1781775277.5699065
+  },
+  "most lidars have an intrinsic tradeoff between acquisition rate and non-ambiguity range. researchers demonstrated a lidar called rrmfc based on an integrated lithium niobate frequency comb, leading to a 1.79 ghz acquisition rate and infinite non-ambiguity range.": {
+    "text": "大多数激光雷达在采集速率和非模糊范围之间有一个内在的权衡。 研究人员展示了一种名为RRMFC的激光雷达，该激光雷达基于集成的铌酸锂频率梳，导致1.79ghz的采集速率和无限的非模糊范围。",
+    "ts": 1781775279.454197
+  },
+  "massive lost mountain cities revealed by lasers": {
+    "text": "激光揭示的巨大失落的山城",
+    "ts": 1781775364.3051872
+  },
+  "drone-mounted lidar scans reveal two remote cities buried high in the mountains of central asia — plus, how a digital watermark could help identify ai-generated text.": {
+    "text": "无人机安装的激光雷达扫描揭示了两个深埋在中亚山区的偏远城市-以及数字水印如何帮助识别AI生成的文本。",
+    "ts": 1781775365.0110126
+  },
+  "measurements of metastable helium in earth’s atmosphere by resonance lidar": {
+    "text": "共振激光雷达测量地球大气中亚稳态氦",
+    "ts": 1781775382.1561556
+  },
+  "metastable helium is a promising target for remote-sensing observations of earth’s thermosphere. this paper reports on the development of a resonance lidar capable of resolving metastable helium density profiles and presents initial results": {
+    "text": "亚稳态氦是地球热层遥感观测的有希望的目标。 本文报告了能够分辨亚稳态氦密度分布的共振激光雷达的发展，并提出了初步结果",
+    "ts": 1781775382.576526
+  },
+  "lidar reveals pre-hispanic low-density urbanism in the bolivian amazon": {
+    "text": "激光雷达揭示了玻利维亚亚马逊地区前西班牙裔低密度城市主义",
+    "ts": 1781775383.8384595
+  },
+  "two remarkably large sites in southwest amazonia, belonging to the casarabe culture, include complex civic-ceremonial architecture and large water-management infrastructure, representing a type of tropical low-density urbanism that has not previously been described in amazonia.": {
+    "text": "亚马逊西南部的两个非常大的遗址属于Casarabe文化，包括复杂的公民仪式建筑和大型水管理基础设施，代表了一种热带低密度城市主义，以前在亚马逊没有",
+    "ts": 1781775384.2962418
+  },
+  "quantum and non-local effects offer over 40 db noise resilience advantage towards quantum lidar": {
+    "text": "量子和非局部效应为量子激光雷达提供超过40dB的噪声恢复能力优势",
+    "ts": 1781775386.0013125
+  },
+  "sensitivity to noise is currently an obstacle to the use of quantum imaging techniques in real-world scenarios. here, exploiting non-local cancellation of dispersion on time-frequency entangled photons, the authors show a 43db improvement in resilience to noise for imaging protocols towards a quantum lidar.": {
+    "text": "对噪声的敏感性目前是在现实场景中使用量子成像技术的障碍。 在这里，利用非局部消除时频纠缠光子上的色散，作者展示了对量子激光雷达成像协议的噪声恢复能力的43db改善。",
+    "ts": 1781775387.8283188
+  },
+  "quantum-enhanced doppler lidar": {
+    "text": "量子增强多普勒激光雷达",
+    "ts": 1781775388.3045056
+  },
+  "uprlimet: upstream regional lidar model for extent of trout in stream networks": {
+    "text": "UPRLIMET：河流网络中鳟鱼范围的上游区域激光雷达模型",
+    "ts": 1781775388.6631908
+  },
+  "a large-scale microelectromechanical-systems-based silicon photonics lidar": {
+    "text": "一种基于微机电系统的大规模硅光子激光雷达",
+    "ts": 1781775389.2689705
+  },
+  "a large focal plane switch array is constructed to steer the laser beam of a lidar system, leading to 3d imaging with 16,384 pixels, improving the resolution and coverage of solid-state lidars.": {
+    "text": "构建了一个大型焦平面开关阵列来引导激光雷达系统的激光束，从而实现16,384像素的3D成像，提高了固态激光雷达的分辨率和复盖范围。",
+    "ts": 1781775389.868268
+  },
+  "investigating coastal change with smartphone lidar": {
+    "text": "用智能手机激光雷达调查海岸变化",
+    "ts": 1781775390.2268195
+  },
+  "gregor luetzenburg describes how lidar built into smartphones can be used to survey coastal cliffs and track their erosion.": {
+    "text": "Gregor Luetzenburg描述了内置于智能手机中的激光雷达如何用于调查沿海悬崖并跟踪其侵蚀情况。",
+    "ts": 1781775390.9792228
+  },
+  "shipborne oceanic high-spectral-resolution lidar for accurate estimation of seawater depth-resolved optical properties": {
+    "text": "用于精确估计海水深度分辨光学特性的船载海洋高光谱分辨率激光雷达",
+    "ts": 1781775391.409444
+  },
+  "storage method of multi-channel lidar data based on tree structure": {
+    "text": "基于树结构的多通道激光雷达数据的存储方法",
+    "ts": 1781775392.343786
+  },
+  "lidar–camera fusion for road detection using a recurrent conditional random field model": {
+    "text": "利用循环条件随机场模型进行道路检测的激光雷达–相机融合",
+    "ts": 1781775394.1944175
+  },
+  "deep learning-based robust positioning for all-weather autonomous driving": {
+    "text": "基于深度学习的全天候自动驾驶鲁棒定位",
+    "ts": 1781775394.4794085
+  },
+  "changing weather conditions pose a challenge for autonomous vehicles. almalioglu and colleagues use a geometry-aware learning technique that fuses visual, lidar and radar information, such that the benefits of each can be used under different weather conditions.": {
+    "text": "不断变化的天气条件给自动驾驶汽车带来了挑战。 Almalioglu及其同事使用融合视觉，激光雷达和雷达信息的几何感知学习技术，以便在不同的天气条件下使用每种方法的好处。",
+    "ts": 1781775395.3184795
+  },
+  "black carbon aerosol number and mass concentration measurements by picosecond short-range elastic backscatter lidar": {
+    "text": "皮秒短程弹性背散射激光雷达测量黑碳气溶胶数量和质量浓度",
+    "ts": 1781775395.61687
+  },
+  "revealing microhabitat requirements of an endangered specialist lizard with lidar": {
+    "text": "用激光雷达揭示濒危专业蜥蜴的微生物需求",
+    "ts": 1781775396.1595402
+  },
+  "metasurface-enhanced light detection and ranging technology": {
+    "text": "元表面增强光检测和测距技术",
+    "ts": 1781775396.6235068
+  },
+  "mimicking human vision with metasurfaces, the authors propose a new paradigm for high field of view and ultrafast lidar, achieving performances also relevant for the next generation of imaging system for adas and robotic systems.": {
+    "text": "作者利用元表面模拟人类视觉，提出了高视场和超快激光雷达的新范例，实现了与下一代ADAS和机器人系统成像系统相关的性能。",
+    "ts": 1781775397.2265797
+  },
+  "improved sampling scheme for lidar in lissajous scanning mode": {
+    "text": "Lissajous扫描模式下激光雷达的改进采样方案",
+    "ts": 1781775397.677348
+  },
+  "video-rate high-precision time-frequency multiplexed 3d coherent ranging": {
+    "text": "视频速率高精度时频复用3d相干测距",
+    "ts": 1781775400.0842075
+  },
+  "frequency-modulated continuous wave lidar has suffered from limited 3d frame rates. here, the authors combine a grating for beam steering with a compressed time-frequency analysis for depth retrieval, and demonstrate real-time densely sampled 3d imaging of moving objects with submillimetre localization accuracy.": {
+    "text": "频率调制连续波激光雷达遭受了有限的3D帧速率。 在这里，作者将用于光束转向的光栅与用于深度检索的压缩时频分析相结合，并演示了具有亚毫米定位精度的移动物体的实时密集采样3D成像。",
+    "ts": 1781775400.8318696
+  },
+  "low-noise frequency-agile photonic integrated lasers for coherent ranging": {
+    "text": "用于相干测距的低噪声频率-捷变光子集成激光器",
+    "ts": 1781775401.1798608
+  },
+  "stable and tunable integrated lasers are fundamental building blocks for applications from spectroscopy to imaging and communication. here the authors present a narrow linewidth hybrid photonic integrated laser with low frequency noise and fast linear wavelength tuning. they then provide an efficient fmcw lidar demonstration.": {
+    "text": "稳定和可调谐的集成激光器是从光谱学到成像和通信应用的基本组成部分。 本文提出了一种具有低频噪声和快速线性波长调谐的窄线宽混合光子集成激光器。 然后，他们提供高效的FMCW激光雷达演示。",
+    "ts": 1781775401.7685997
+  },
+  "tributary channel networks formed by depositional processes": {
+    "text": "沉积过程形成的支流通道网络",
+    "ts": 1781775403.580251
+  },
+  "drainage divides between coastal plain channel networks can be constructed through depositional, rather than erosional, processes according to a lidar-based topographic analysis of the gulf of mexico coastal plain.": {
+    "text": "根据基于激光雷达的墨西哥湾沿海平原地形分析，可以通过沉积而不是侵蚀过程构建沿海平原通道网络之间的排水划分。",
+    "ts": 1781775403.9531727
+  },
+  "all-solid-state spatial light modulator with independent phase and amplitude control for three-dimensional lidar applications": {
+    "text": "用于三维激光雷达应用的具有独立相位和幅度控制的全固态空间光调制器",
+    "ts": 1781775633.1591713
+  },
+  "by controlling two voltage gates separately from one another, a spatial light modulator has been made that can continuously vary the phase of 360 degrees while independently adjusting the amplitude.": {
+    "text": "通过彼此分开地控制两个电压门，已经制成了可以连续地改变360度的相位同时独立地调节幅度的空间光调制器。",
+    "ts": 1781775633.617968
+  },
+  "monitoring atmospheric particulate matters using vertically resolved measurements of a polarization lidar, in-situ recordings and satellite data over tehran, iran": {
+    "text": "利用极化激光雷达的垂直分辨测量、原位记录和伊朗德黑兰上空的卫星数据监测大气颗粒物",
+    "ts": 1781775634.1665967
+  },
+  "inverse-designed non-reciprocal pulse router for chip-based lidar": {
+    "text": "基于芯片的激光雷达的逆设计非互易脉冲路由器",
+    "ts": 1781775635.0932858
+  },
+  "optical nonlinearity is exploited for non-reciprocal transmission and integrated frequency comb-based optical ranging.": {
+    "text": "利用光学非线性进行非互易传输和基于频率梳的集成光学测距.",
+    "ts": 1781775635.3900914
+  },
+  "large-scale early maya sites in mexico revealed by lidar mapping technology": {
+    "text": "激光雷达测绘技术揭示的墨西哥早期大型玛雅遗址",
+    "ts": 1781775635.891538
+  },
+  "archaeology is transforming our view of how ancient maya societies developed. use of lidar technology has now led to the discovery that large, monumental structures that aid naked-eye astronomy were built unexpectedly early.": {
+    "text": "考古学正在改变我们对古代玛雅社会发展的看法。 激光雷达技术的使用现在已经导致人们发现，有助于裸眼天文学的大型纪念性结构意外地在早期建造。",
+    "ts": 1781775636.4121685
+  },
+  "lidar observations of large-amplitude mountain waves in the stratosphere above tierra del fuego, argentina": {
+    "text": "阿根廷火地岛上平流层大振幅山波的激光雷达观测",
+    "ts": 1781775636.9875543
+  },
+  "evaluating the integrity of forested riparian buffers over a large area using lidar data and google earth engine": {
+    "text": "使用激光雷达数据和Google地球引擎评估大面积森林河岸缓冲区的完整性",
+    "ts": 1781775637.5006027
+  },
+  "author correction: space lidar observations constrain longwave cloud feedback": {
+    "text": "作者更正：空间激光雷达观测约束长波云反馈",
+    "ts": 1781775638.2156472
+  },
+  "repeated giant earthquakes on the wairarapa fault, new zealand, revealed by lidar-based paleoseismology": {
+    "text": "基于激光雷达的古地震揭示了新西兰Wairarapa断层上的重复巨震",
+    "ts": 1781775638.5690656
+  },
+  "application of ground-based lidar for analysing oil palm canopy properties on the occurrence of basal stem rot (bsr) disease": {
+    "text": "地面激光雷达在油棕树冠特性分析基础茎腐病发生中的应用",
+    "ts": 1781775641.7207265
+  },
+  "monumental architecture at aguada fénix and the rise of maya civilization": {
+    "text": "Aguada Fénix的纪念性建筑和玛雅文明的兴起",
+    "ts": 1781775642.234
+  },
+  "lidar survey of the maya lowlands uncovers the monumental site of aguada fénix, which dates to around 1000–800bcand points to the role of communal construction in the development of maya civilization.": {
+    "text": "对玛雅低地的激光雷达调查揭示了Aguada Fénix的纪念性遗址，其历史可追溯到1000–800bc并指出了社区建设在玛雅文明发展中的作用。",
+    "ts": 1781775642.6046858
+  },
+  "massively parallel coherent laser ranging using a soliton microcomb": {
+    "text": "使用孤子微型计算机的大规模平行相干激光测距",
+    "ts": 1781775643.1547706
+  },
+  "a massively parallel coherent light detection and ranging (lidar) scheme using a soliton microcomb—a light source that emits a wide spectrum of sharp lines with equally spaced frequencies—is described.": {
+    "text": "描述了使用孤子microcomb的大规模平行相干光检测和测距（lidar）方案—一种发射具有等间隔频率的宽光谱尖锐线的光源—。",
+    "ts": 1781775643.8199217
+  }
+}

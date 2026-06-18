@@ -1,0 +1,1023 @@
+{
+  "articles": [
+    {
+      "href": "/articles/s41598-026-55208-2",
+      "title": "Group-aware and position-interactive learning for point cloud robust segmentation in subterranean environments",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Mengting LiuHaijiang ZhuNing An",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "地下环境中点云鲁棒分割的群体感知和位置交互学习",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-55208-2",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "local_path": "papers\\2026\\Scientific Reports\\Group-aware and position-interactive learning for point cloud robust segmentation in subterranean environments.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-54597-8",
+      "title": "A weld point cloud recognition method based on an improved Light Gradient Boosting Machine",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Hongtao YangZiqiang BiYunlong Cheng",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "一种基于改进光梯度提升机的焊缝点云识别方法",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-54597-8",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "local_path": "papers\\2026\\Scientific Reports\\A weld point cloud recognition method based on an improved Light Gradient Boosting Machine.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-026-02634-0",
+      "title": "Detection of wall damage in industrial heritage by fitting initial plane with 3D point cloud",
+      "year": 2026,
+      "journal": "npj Heritage Science",
+      "authors": "Qiguo LiTingting GaoWeiran Cheng",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "用三维点云拟合初始平面检测工业遗产中的墙体损伤",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-026-02634-0",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "local_path": "papers\\2026\\npj Heritage Science\\Detection of wall damage in industrial heritage by fitting initial plane with 3D point cloud.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41467-025-66855-w",
+      "title": "SlingBAG: point cloud-based iterative algorithm for large-scale 3D photoacoustic imaging",
+      "year": 2025,
+      "journal": "Nature Communications",
+      "authors": "Shuang LiYibing WangChanghui Li",
+      "snippet": "Researchers present SlingBAG, an iterative reconstruction algorithm for large-scale 3D photoacoustic imaging. It uses an adaptive point cloud model to achieve high-quality imaging from sparse data, notably cutting cost in both memory and time.",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "SlingBAG：基于点云的大规模三维光声成像迭代算法",
+      "translated_snippet": "研究人员提出了SlingBAG，一种用于大规模3d光声成像的迭代重建算法。 它使用自适应点云模型从稀疏数据中实现高质量成像，显着降低了内存和时间成本。",
+      "doi": "10.1038/s41467-025-66855-w",
+      "_journal_metrics": {
+        "name": "Nature Communications",
+        "jcr_if": 18.1,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Nature Communications\\SlingBAG point cloud-based iterative algorithm for large-scale 3D photoacoustic imaging.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41592-025-02794-0",
+      "title": "CLEM-Reg: an automated point cloud-based registration algorithm for volume correlative light and electron microscopy",
+      "year": 2025,
+      "journal": "Nature Methods",
+      "authors": "Daniel KrentzelMatouš ElphickMartin L. Jones",
+      "snippet": "CLEM-Reg automates the three-dimensional alignment of volume correlative light and electron microscopy datasets by leveraging probabilistic point cloud registration techniques for fast and accurate results across diverse datasets.",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "CLEM-Reg：一种基于点云的体积相关光和电子显微镜配准算法",
+      "translated_snippet": "CLEM-Reg通过利用概率点云配准技术在不同数据集之间快速准确地获得结果，自动对体积相关光和电子显微镜数据集进行三维对齐。",
+      "doi": "10.1038/s41592-025-02794-0",
+      "_journal_metrics": {
+        "name": "Nature Methods",
+        "jcr_if": 28.3,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Nature Methods\\CLEM-Reg an automated point cloud-based registration algorithm for volume correlative light and electron microscopy.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41592-025-02752-w",
+      "title": "Decoding 3D cell morphology with interpretable point cloud models",
+      "year": 2025,
+      "journal": "Nature Methods",
+      "authors": "Siewert Hugelier",
+      "snippet": "The morphology of fragmented cellular structures can be captured by converting microscopy images to 3D point clouds and analyzing them with rotation-invariant deep-learning models. These compact models represent a powerful alternative to conventional pixel-based analysis pipelines because they achieve high reconstruction and classification accuracies while remaining fast and biologically interpretable.",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "利用可解释点云模型解码3d细胞形态",
+      "translated_snippet": "通过将显微镜图像转换为3D点云并使用旋转不变深度学习模型对其进行分析，可以捕获碎片细胞结构的形态。 这些紧凑的模型是传统基于像素的分析管道的强大替代方案，因为它们在保持快速和生物可解释的同时实现了较高的重建和分类精度。",
+      "doi": "10.1038/s41592-025-02752-w",
+      "_journal_metrics": {
+        "name": "Nature Methods",
+        "jcr_if": 28.3,
+        "jcr_zone": "Q1"
+      },
+      "fail_reason": "返回HTML页面",
+      "fail_reason_detail": "Nature返回了HTML页面而非PDF，可能需要登录或订阅",
+      "download_status": "failed"
+    },
+    {
+      "href": "/articles/s41598-025-04691-0",
+      "title": "Dual-targeted adversarial noise for 3D point cloud classification model",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Taehwa LeeSoojin LeeHyun Kwon",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "三维点云分类模型的双目标对抗性噪声",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-04691-0",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Dual-targeted adversarial noise for 3D point cloud classification model.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-40011-w",
+      "title": "Research on a point cloud registration method based on the combination of hash functions and the grey wolf optimizer",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Changliang ZhangQingshan XuGongqin Zhu",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于哈希函数与灰狼优化器组合的点云配准方法研究",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-40011-w",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\Research on a point cloud registration method based on the combination of hash functions and the grey wolf optimizer.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-026-02331-y",
+      "title": "Multiscale voxel feature fusion network for large scale noisy point cloud completion in cultural heritage restoration",
+      "year": 2026,
+      "journal": "npj Heritage Science",
+      "authors": "Weite LiJiao PanSatoshi Tanaka",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "文化遗产修复中大规模噪声点云完成的多尺度体素特征融合网络",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-026-02331-y",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\npj Heritage Science\\Multiscale voxel feature fusion network for large scale noisy point cloud completion in cultural heritage restoration.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-025-02064-4",
+      "title": "Cross-Domain multi-channel transformer for point cloud registration in cultural heritage digital preservation",
+      "year": 2025,
+      "journal": "npj Heritage Science",
+      "authors": "Pengbo ZhouLi AnYang Xu",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "文化遗产数字保存中点云登记的跨域多通道变压器",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-025-02064-4",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\npj Heritage Science\\Cross-Domain multi-channel transformer for point cloud registration in cultural heritage digital preservation.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-026-02533-4",
+      "title": "Jiandu point cloud registration using high-resolution data and generalized t-student kernel",
+      "year": 2026,
+      "journal": "npj Heritage Science",
+      "authors": "Qiang ZhangChenyang WangTeng Wan",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "使用高分辨率数据和广义t-student内核的建都点云配准",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-026-02533-4",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\npj Heritage Science\\Jiandu point cloud registration using high-resolution data and generalized t-student kernel.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-48606-z",
+      "title": "DyReMamba for efficient point cloud analysis with dynamic reordering and bidirectional state space modeling",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Zijian LiNian WangMin Guo",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "DyReMamba用于动态重排序和双向状态空间建模的高效点云分析",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-48606-z",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\DyReMamba for efficient point cloud analysis with dynamic reordering and bidirectional state space modeling.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-49367-5",
+      "title": "Adaptive multi-sensor point cloud fusion for geometric reconstruction toward digital twin construction based on quality-driven weight optimization",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Liyuan MengYikang LiuJie Zhu",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于质量驱动权重优化的几何重建自适应多传感器点云融合",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-49367-5",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\Adaptive multi-sensor point cloud fusion for geometric reconstruction toward digital twin construction based on quality-driven weight optimization.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-18099-3",
+      "title": "Research on train wheel point cloud registration algorithm based on key points by fusing Super-4PCS and ICP",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Qian XiaoXueshan GaoKaizhi Shi",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "Super-4PCS与ICP融合基于关键点的列车轮点云配准算法研究",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-18099-3",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Research on train wheel point cloud registration algorithm based on key points by fusing Super-4PCS and ICP.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-025-02016-y",
+      "title": "A point cloud simplification method using clustering and saliency for cultural heritage reconstruction",
+      "year": 2025,
+      "journal": "npj Heritage Science",
+      "authors": "Jian LiChenyang PengXiaoqian Jin",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "一种利用聚类和显着性进行文化遗产重建的点云简化方法",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-025-02016-y",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\npj Heritage Science\\A point cloud simplification method using clustering and saliency for cultural heritage reconstruction.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-026-02496-6",
+      "title": "A residual mamba point cloud classification framework for 3D Terracotta Warrior fragments",
+      "year": 2026,
+      "journal": "npj Heritage Science",
+      "authors": "Yajing LiMingquan ZhouLi An",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "一种3d兵马俑碎片的残曼巴点云分类框架",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-026-02496-6",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\npj Heritage Science\\A residual mamba point cloud classification framework for 3D Terracotta Warrior fragments.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-47484-9",
+      "title": "Learning improved representations in encoder-decoder networks for point cloud registration via point interaction modules",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Ming WeiSven SickertJoachim Denzler",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "通过点交互模块学习用于点云配准的编码器-解码器网络中的改进表示",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-47484-9",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\Learning improved representations in encoder-decoder networks for point cloud registration via point interaction modules.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-02719-z",
+      "title": "An aerial point cloud classification using point transformer via multi-feature fusion",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Jiechen PanJiayin CaoGaoshuang Huang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于多特征融合的点变换空中点云分类",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-02719-z",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\An aerial point cloud classification using point transformer via multi-feature fusion.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-42202-x",
+      "title": "Multi-temporal analysis of mountainous terrain changes based on UAV images and point cloud data",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Tsung-Chin HouThanh Bao Nhut TrinhJiun-Shyan Chen",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于无人机图像和点云数据的山地地形变化多时间分析",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-42202-x",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\Multi-temporal analysis of mountainous terrain changes based on UAV images and point cloud data.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-44111-5",
+      "title": "Generative adversarial networks for high-fidelity 3D point cloud completion",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Di ZhaoSizhe MaoHui Huang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "用于高保真3D点云完成的生成对抗网络",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-44111-5",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\Generative adversarial networks for high-fidelity 3D point cloud completion.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-025-01639-5",
+      "title": "Multiscale hierarchy denoising method for heritage building point cloud model noise removal",
+      "year": 2025,
+      "journal": "npj Heritage Science",
+      "authors": "Sha LiuBin Mamat Mohd JakiQi Liu",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "文物建筑点云模型噪声去除的多尺度层次去噪方法",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-025-01639-5",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\npj Heritage Science\\Multiscale hierarchy denoising method for heritage building point cloud model noise removal.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-98521-y",
+      "title": "Partial contrastive point cloud self-supervised representation learning",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Zijun ChengYiguo Wang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "部分对比点云自监督表示学习",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-98521-y",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Partial contrastive point cloud self-supervised representation learning.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-94310-9",
+      "title": "Automatic measurement of proximal femoral morphological parameters using point cloud semantic segmentation technology",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Yagang WangQiulong YangMiaotian Tang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "利用点云语义分割技术自动测量股骨近端形态参数",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-94310-9",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Automatic measurement of proximal femoral morphological parameters using point cloud semantic segmentation technology.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-025-01701-2",
+      "title": "Cross modal networks for point cloud semantic segmentation of Chinese ancient buildings",
+      "year": 2025,
+      "journal": "npj Heritage Science",
+      "authors": "Zhiying XieHanxin LiuLiang Zhong",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "中国古建筑点云语义分割的交叉模态网络",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-025-01701-2",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\npj Heritage Science\\Cross modal networks for point cloud semantic segmentation of Chinese ancient buildings.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-38839-3",
+      "title": "SPCNNet: spiking point cloud neural network for morphological neuron classification",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Xianghong LinMingshuai YuXiangwen Wang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "Spcnnet:用于形态神经元分类的尖点云神经网络",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-38839-3",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\SPCNNet spiking point cloud neural network for morphological neuron classification.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-86704-6",
+      "title": "Multi-stage refinement network for point cloud completion based on geodesic attention",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Yuchen ChangKaiping Wang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于测地线注意力的点云完井多级细化网络",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-86704-6",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Multi-stage refinement network for point cloud completion based on geodesic attention.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-026-35473-x",
+      "title": "Development of a stream DTM generation methodology using UAV-based SfM and LiDAR point cloud",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "authors": "Jaejun GouHyeokjin LeeInhong Song",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于无人机的SfM和激光雷达点云流DTM生成方法的开发",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-026-35473-x",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Reports\\Development of a stream DTM generation methodology using UAV-based SfM and LiDAR point cloud.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-025-02292-8",
+      "title": "Learning discriminative universal background knowledge for few-shot point cloud semantic segmentation of architectural cultural heritage",
+      "year": 2026,
+      "journal": "npj Heritage Science",
+      "authors": "Rui LiuJianghong ZhaoJifu Zhao",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "建筑文化遗产少拍点云语义分割的判别通用背景知识的学习",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-025-02292-8",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\npj Heritage Science\\Learning discriminative universal background knowledge for few-shot point cloud semantic segmentation of architectural cultural heritage.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-026-02333-w",
+      "title": "Deformation and disease detection of Tulou based on multi-source 3D point cloud fusion",
+      "year": 2026,
+      "journal": "npj Heritage Science",
+      "authors": "Jiahao ZhangShengjin ZouHua Tian",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于多源三维点云融合的土楼变形与病害检测",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-026-02333-w",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\npj Heritage Science\\Deformation and disease detection of Tulou based on multi-source 3D point cloud fusion.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-024-77230-y",
+      "title": "Arch dam point cloud segmentation based on deep feature learning and normal vector data optimization",
+      "year": 2024,
+      "journal": "Scientific Reports",
+      "authors": "Huokun LiYuekang LiBo Liu",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于深度特征学习和法向量数据优化的拱坝点云分割",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-024-77230-y",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2024\\Scientific Reports\\Arch dam point cloud segmentation based on deep feature learning and normal vector data optimization.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-024-01487-9",
+      "title": "Ganet: graph attention based Terracotta Warriors point cloud completion network",
+      "year": 2024,
+      "journal": "npj Heritage Science",
+      "authors": "Jian GaoYuhe ZhangGuohua Geng",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于图关注的兵马俑点云完成网络",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-024-01487-9",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2024\\npj Heritage Science\\Ganet graph attention based Terracotta Warriors point cloud completion network.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-28352-4",
+      "title": "Combined image block and DBSCAN processing for large field of view structured light point cloud denoising",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Keming ZhangDiwei YuPing Sun",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "用于大视场结构光点云去噪的组合图像块和DBSCAN处理",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-28352-4",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Combined image block and DBSCAN processing for large field of view structured light point cloud denoising.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-30323-8",
+      "title": "Automated detection of cylindrical structures in complex pipelines using iterative point cloud segmentation and high-precision fitting",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Gengchen Cao",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "利用迭代点云分割和高精度拟合实现复杂管道中圆柱结构的自动检测",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-30323-8",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Automated detection of cylindrical structures in complex pipelines using iterative point cloud segmentation and high-precision fitting.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-025-02246-0",
+      "title": "Individual segmentation method of ancient architectural components based on point cloud and construction techniques",
+      "year": 2025,
+      "journal": "npj Heritage Science",
+      "authors": "Chunmei HuYue YangZiyue You",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于点云和施工技术的古建筑构件个体分割方法",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-025-02246-0",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\npj Heritage Science\\Individual segmentation method of ancient architectural components based on point cloud and construction techniques.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-32832-y",
+      "title": "Geometry-aware point cloud clustering for spherical-component aggregate modeling",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Yuta MuramatsuSyuhei SatoKaisei Sakurai",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "用于球面分量集合体建模的几何感知点云聚类",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-32832-y",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Geometry-aware point cloud clustering for spherical-component aggregate modeling.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-31201-z",
+      "title": "Detecting continuous structural heterogeneity in single molecule localization microscopy data with a point cloud variational auto-encoder",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Sobhan HaghparastYi ZhangBernd Rieger",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "用点云变分自动编码器检测单分子定位显微镜数据中的连续结构异质性",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-31201-z",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Detecting continuous structural heterogeneity in single molecule localization microscopy data with a point cloud variational auto-encoder.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-26225-4",
+      "title": "Bridging domain gaps in agricultural 3D point cloud classification using adversarial domain adaptation",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Zainab FatimaShehnila ZardariMuhammad Hassan Tanveer",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "利用对抗域适应在农业三维点云分类中弥合域差距",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-26225-4",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Bridging domain gaps in agricultural 3D point cloud classification using adversarial domain adaptation.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-28729-5",
+      "title": "Three stream fusion network with color aware transformer for image to point cloud registration",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Muyao PengPei AnQiong Liu",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "具有颜色感知变压器的三流融合网络，用于图像到点云配准",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-28729-5",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Three stream fusion network with color aware transformer for image to point cloud registration.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41597-026-07070-0",
+      "title": "Small Underwater Objects 3D Point Cloud Dataset Using Mechanical Scanning Sonar",
+      "year": 2026,
+      "journal": "Scientific Data",
+      "authors": "Ji-Wan HaWoen-Sug ChoiMin-Seok Son",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "使用机械扫描声纳的小型水下物体3D点云数据集",
+      "translated_snippet": "",
+      "doi": "10.1038/s41597-026-07070-0",
+      "_journal_metrics": {
+        "name": "Scientific Data",
+        "jcr_if": 6.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2026\\Scientific Data\\Small Underwater Objects 3D Point Cloud Dataset Using Mechanical Scanning Sonar.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-024-65233-8",
+      "title": "A noise-reduction algorithm for raw 3D point cloud data of asphalt pavement surface texture",
+      "year": 2024,
+      "journal": "Scientific Reports",
+      "authors": "Shihai DingXiaoping ChenHuaping Yang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "沥青路面表面纹理原始三维点云数据的降噪算法",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-024-65233-8",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2024\\Scientific Reports\\A noise-reduction algorithm for raw 3D point cloud data of asphalt pavement surface texture.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s40494-024-01252-y",
+      "title": "Application of 3D laser scanning technology for mapping and accuracy assessment of the point cloud model for the Great Achievement Palace heritage building",
+      "year": 2024,
+      "journal": "npj Heritage Science",
+      "authors": "Sha LiuMohd Jaki Bin Mamat",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "3d激光扫描技术在大成就宫文物建筑点云模型测绘与精度评估中的应用",
+      "translated_snippet": "",
+      "doi": "10.1038/s40494-024-01252-y",
+      "_journal_metrics": {
+        "name": "npj Heritage Science",
+        "jcr_if": 5.2,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2024\\npj Heritage Science\\Application of 3D laser scanning technology for mapping and accuracy assessment of the point cloud model for the Great Achievement Palace heritage building.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-23096-7",
+      "title": "Nutritional assessment system integrating semantic segmentation and point cloud modeling techniques",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Chin-Hsuan LinJung-Tang Huang",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "融合语义分割和点云建模技术的营养评估系统",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-23096-7",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Nutritional assessment system integrating semantic segmentation and point cloud modeling techniques.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-025-23019-6",
+      "title": "Deep segmentation of 3+1D radar point cloud for real-time roadside traffic user detection",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Savankumar BhanderiShiva AgrawalGordon Elger",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "3+1D雷达点云深度分割，实现实时路边交通用户检测",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-23019-6",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "local_path": "papers\\2025\\Scientific Reports\\Deep segmentation of 3+1D radar point cloud for real-time roadside traffic user detection.pdf",
+      "download_status": "exists"
+    },
+    {
+      "href": "/articles/s41598-023-50658-4",
+      "title": "Surface and underwater human pose recognition based on temporal 3D point cloud deep learning",
+      "year": 2024,
+      "journal": "Scientific Reports",
+      "authors": "Haijian WangZhenyu WuXuemei Zhao",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于时间三维点云深度学习的水面和水下人体姿态识别",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-023-50658-4",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "file_size": 4744935,
+      "local_path": "papers\\2024\\Scientific Reports\\Surface and underwater human pose recognition based on temporal 3D point cloud deep learning.pdf",
+      "download_status": "success"
+    },
+    {
+      "href": "/articles/s41598-025-18946-3",
+      "title": "3D point cloud lithology identification based on stratigraphically constrained continuous clustering",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Binqing GanRan JingLongfan Li",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "基于地层学约束连续聚类的三维点云岩性识别",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-18946-3",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "file_size": 5412422,
+      "local_path": "papers\\2025\\Scientific Reports\\3D point cloud lithology identification based on stratigraphically constrained continuous clustering.pdf",
+      "download_status": "success"
+    },
+    {
+      "href": "/articles/s41598-025-06902-0",
+      "title": "AI-driven point cloud framework for predicting solder joint reliability using 3D FEA data",
+      "year": 2025,
+      "journal": "Scientific Reports",
+      "authors": "Mohd Zubair AkhtarMaximilian SchmidGordon Elger",
+      "snippet": "",
+      "matched_keywords": [
+        "point cloud"
+      ],
+      "translated_title": "利用三维有限元数据预测焊点可靠性的人工智能驱动点云框架",
+      "translated_snippet": "",
+      "doi": "10.1038/s41598-025-06902-0",
+      "_journal_metrics": {
+        "name": "Scientific Reports",
+        "jcr_if": 4.9,
+        "jcr_zone": "Q1"
+      },
+      "_pdf_accessible": true,
+      "file_size": 3624046,
+      "local_path": "papers\\2025\\Scientific Reports\\AI-driven point cloud framework for predicting solder joint reliability using 3D FEA data.pdf",
+      "download_status": "success"
+    }
+  ],
+  "stats": {
+    "found": 46,
+    "downloaded": 3,
+    "failed": 1,
+    "skipped": 42
+  },
+  "timestamp": "2026-06-18T18:11:42.948859"
+}

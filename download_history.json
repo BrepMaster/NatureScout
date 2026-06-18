@@ -1,0 +1,731 @@
+[
+  {
+    "title": "Multi-scale computer-aided design and photo-controlled macromolecular synthesis boosting uranium harvesting from seawater",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:14:30",
+    "file_size": 3505776,
+    "file_path": "papers\\2022\\Nature Communications\\Multi-scale computer-aided design and photo-controlled macromolecular synthesis boosting uranium harvesting from seawater.pdf",
+    "href": "/articles/s41467-022-31360-x"
+  },
+  {
+    "title": "Computer-aided design and 3-dimensional artificial/convolutional neural network for digital partial dental crown synthesis and validation",
+    "year": 2023,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:14:35",
+    "file_size": 1410323,
+    "file_path": "papers\\2023\\Scientific Reports\\Computer-aided design and 3-dimensional artificialconvolutional neural network for digital partial dental crown synthesis and validation.pdf",
+    "href": "/articles/s41598-023-28442-1"
+  },
+  {
+    "title": "The oblique triangle configuration of three parallel screws for femoral neck fracture fixation using computer-aided design modules",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:14:39",
+    "file_size": 1652074,
+    "file_path": "papers\\2022\\Scientific Reports\\The oblique triangle configuration of three parallel screws for femoral neck fracture fixation using computer-aided design modules.pdf",
+    "href": "/articles/s41598-021-03666-1"
+  },
+  {
+    "title": "RetroBioCat as a computer-aided synthesis planning tool for biocatalytic reactions and cascades",
+    "year": 2021,
+    "journal": "Nature",
+    "download_time": "2026-06-18 17:14:47",
+    "file_size": 2295350,
+    "file_path": "papers\\2021\\Nature\\RetroBioCat as a computer-aided synthesis planning tool for biocatalytic reactions and cascades.pdf",
+    "href": "/articles/s41929-020-00556-z"
+  },
+  {
+    "title": "Integrated computer-aided engineering and design for DNA assemblies",
+    "year": 2021,
+    "journal": "Nature Materials",
+    "download_time": "2026-06-18 17:14:52",
+    "file_size": 16645185,
+    "file_path": "papers\\2021\\Nature Materials\\Integrated computer-aided engineering and design for DNA assemblies.pdf",
+    "href": "/articles/s41563-021-00978-5"
+  },
+  {
+    "title": "RNA origami design tools enable cotranscriptional folding of kilobase-sized nanoscaffolds",
+    "year": 2021,
+    "journal": "Nature Chemistry",
+    "download_time": "2026-06-18 17:15:04",
+    "file_size": 14861236,
+    "file_path": "papers\\2021\\Nature Chemistry\\RNA origami design tools enable cotranscriptional folding of kilobase-sized nanoscaffolds.pdf",
+    "href": "/articles/s41557-021-00679-1"
+  },
+  {
+    "title": "CAD we share? Publishing reproducible microscope hardware",
+    "year": 2022,
+    "journal": "Nature Methods",
+    "download_time": "2026-06-18 17:15:34",
+    "file_size": 1529979,
+    "file_path": "papers\\2022\\Nature Methods\\CAD we share Publishing reproducible microscope hardware.pdf",
+    "href": "/articles/s41592-022-01484-5"
+  },
+  {
+    "title": "Group-aware and position-interactive learning for point cloud robust segmentation in subterranean environments",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:18:20",
+    "file_size": 17240610,
+    "file_path": "papers\\2026\\Scientific Reports\\Group-aware and position-interactive learning for point cloud robust segmentation in subterranean environments.pdf",
+    "href": "/articles/s41598-026-55208-2"
+  },
+  {
+    "title": "A weld point cloud recognition method based on an improved Light Gradient Boosting Machine",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:18:25",
+    "file_size": 6142859,
+    "file_path": "papers\\2026\\Scientific Reports\\A weld point cloud recognition method based on an improved Light Gradient Boosting Machine.pdf",
+    "href": "/articles/s41598-026-54597-8"
+  },
+  {
+    "title": "Detection of wall damage in industrial heritage by fitting initial plane with 3D point cloud",
+    "year": 2026,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:19:18",
+    "file_size": 167681671,
+    "file_path": "papers\\2026\\npj Heritage Science\\Detection of wall damage in industrial heritage by fitting initial plane with 3D point cloud.pdf",
+    "href": "/articles/s40494-026-02634-0"
+  },
+  {
+    "title": "SlingBAG: point cloud-based iterative algorithm for large-scale 3D photoacoustic imaging",
+    "year": 2025,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:19:24",
+    "file_size": 5487532,
+    "file_path": "papers\\2025\\Nature Communications\\SlingBAG point cloud-based iterative algorithm for large-scale 3D photoacoustic imaging.pdf",
+    "href": "/articles/s41467-025-66855-w"
+  },
+  {
+    "title": "Single-shot 3D imaging with point cloud projection based on metadevice",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:19:28",
+    "file_size": 4386489,
+    "file_path": "papers\\2022\\Nature Communications\\Single-shot 3D imaging with point cloud projection based on metadevice.pdf",
+    "href": "/articles/s41467-022-35483-z"
+  },
+  {
+    "title": "CLEM-Reg: an automated point cloud-based registration algorithm for volume correlative light and electron microscopy",
+    "year": 2025,
+    "journal": "Nature Methods",
+    "download_time": "2026-06-18 17:19:37",
+    "file_size": 15005625,
+    "file_path": "papers\\2025\\Nature Methods\\CLEM-Reg an automated point cloud-based registration algorithm for volume correlative light and electron microscopy.pdf",
+    "href": "/articles/s41592-025-02794-0"
+  },
+  {
+    "title": "Dual-targeted adversarial noise for 3D point cloud classification model",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:19:59",
+    "file_size": 3117381,
+    "file_path": "papers\\2025\\Scientific Reports\\Dual-targeted adversarial noise for 3D point cloud classification model.pdf",
+    "href": "/articles/s41598-025-04691-0"
+  },
+  {
+    "title": "Research on a point cloud registration method based on the combination of hash functions and the grey wolf optimizer",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:20:06",
+    "file_size": 4290558,
+    "file_path": "papers\\2026\\Scientific Reports\\Research on a point cloud registration method based on the combination of hash functions and the grey wolf optimizer.pdf",
+    "href": "/articles/s41598-026-40011-w"
+  },
+  {
+    "title": "Multiscale voxel feature fusion network for large scale noisy point cloud completion in cultural heritage restoration",
+    "year": 2026,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:20:14",
+    "file_size": 2758794,
+    "file_path": "papers\\2026\\npj Heritage Science\\Multiscale voxel feature fusion network for large scale noisy point cloud completion in cultural heritage restoration.pdf",
+    "href": "/articles/s40494-026-02331-y"
+  },
+  {
+    "title": "PoCA: a software platform for point cloud data visualization and quantification",
+    "year": 2023,
+    "journal": "Nature Methods",
+    "download_time": "2026-06-18 17:20:21",
+    "file_size": 2588391,
+    "file_path": "papers\\2023\\Nature Methods\\PoCA a software platform for point cloud data visualization and quantification.pdf",
+    "href": "/articles/s41592-023-01811-4"
+  },
+  {
+    "title": "Adaptive deep learning-based neighborhood search method for point cloud",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:20:27",
+    "file_size": 1800429,
+    "file_path": "papers\\2022\\Scientific Reports\\Adaptive deep learning-based neighborhood search method for point cloud.pdf",
+    "href": "/articles/s41598-022-06200-z"
+  },
+  {
+    "title": "Cross-Domain multi-channel transformer for point cloud registration in cultural heritage digital preservation",
+    "year": 2025,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:20:34",
+    "file_size": 4913374,
+    "file_path": "papers\\2025\\npj Heritage Science\\Cross-Domain multi-channel transformer for point cloud registration in cultural heritage digital preservation.pdf",
+    "href": "/articles/s40494-025-02064-4"
+  },
+  {
+    "title": "Jiandu point cloud registration using high-resolution data and generalized t-student kernel",
+    "year": 2026,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:20:38",
+    "file_size": 2936950,
+    "file_path": "papers\\2026\\npj Heritage Science\\Jiandu point cloud registration using high-resolution data and generalized t-student kernel.pdf",
+    "href": "/articles/s40494-026-02533-4"
+  },
+  {
+    "title": "DyReMamba for efficient point cloud analysis with dynamic reordering and bidirectional state space modeling",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:20:41",
+    "file_size": 2497658,
+    "file_path": "papers\\2026\\Scientific Reports\\DyReMamba for efficient point cloud analysis with dynamic reordering and bidirectional state space modeling.pdf",
+    "href": "/articles/s41598-026-48606-z"
+  },
+  {
+    "title": "Adaptive multi-sensor point cloud fusion for geometric reconstruction toward digital twin construction based on quality-driven weight optimization",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:20:48",
+    "file_size": 5031137,
+    "file_path": "papers\\2026\\Scientific Reports\\Adaptive multi-sensor point cloud fusion for geometric reconstruction toward digital twin construction based on quality-driven weight optimization.pdf",
+    "href": "/articles/s41598-026-49367-5"
+  },
+  {
+    "title": "Research on train wheel point cloud registration algorithm based on key points by fusing Super-4PCS and ICP",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:20:55",
+    "file_size": 4585694,
+    "file_path": "papers\\2025\\Scientific Reports\\Research on train wheel point cloud registration algorithm based on key points by fusing Super-4PCS and ICP.pdf",
+    "href": "/articles/s41598-025-18099-3"
+  },
+  {
+    "title": "A point cloud simplification method using clustering and saliency for cultural heritage reconstruction",
+    "year": 2025,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:21:00",
+    "file_size": 4900219,
+    "file_path": "papers\\2025\\npj Heritage Science\\A point cloud simplification method using clustering and saliency for cultural heritage reconstruction.pdf",
+    "href": "/articles/s40494-025-02016-y"
+  },
+  {
+    "title": "A residual mamba point cloud classification framework for 3D Terracotta Warrior fragments",
+    "year": 2026,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:21:04",
+    "file_size": 6096133,
+    "file_path": "papers\\2026\\npj Heritage Science\\A residual mamba point cloud classification framework for 3D Terracotta Warrior fragments.pdf",
+    "href": "/articles/s40494-026-02496-6"
+  },
+  {
+    "title": "Learning improved representations in encoder-decoder networks for point cloud registration via point interaction modules",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:10",
+    "file_size": 3406125,
+    "file_path": "papers\\2026\\Scientific Reports\\Learning improved representations in encoder-decoder networks for point cloud registration via point interaction modules.pdf",
+    "href": "/articles/s41598-026-47484-9"
+  },
+  {
+    "title": "An aerial point cloud classification using point transformer via multi-feature fusion",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:14",
+    "file_size": 10001349,
+    "file_path": "papers\\2025\\Scientific Reports\\An aerial point cloud classification using point transformer via multi-feature fusion.pdf",
+    "href": "/articles/s41598-025-02719-z"
+  },
+  {
+    "title": "Multi-temporal analysis of mountainous terrain changes based on UAV images and point cloud data",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:17",
+    "file_size": 2355616,
+    "file_path": "papers\\2026\\Scientific Reports\\Multi-temporal analysis of mountainous terrain changes based on UAV images and point cloud data.pdf",
+    "href": "/articles/s41598-026-42202-x"
+  },
+  {
+    "title": "Generative adversarial networks for high-fidelity 3D point cloud completion",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:20",
+    "file_size": 5048866,
+    "file_path": "papers\\2026\\Scientific Reports\\Generative adversarial networks for high-fidelity 3D point cloud completion.pdf",
+    "href": "/articles/s41598-026-44111-5"
+  },
+  {
+    "title": "Multiscale hierarchy denoising method for heritage building point cloud model noise removal",
+    "year": 2025,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:21:24",
+    "file_size": 14026588,
+    "file_path": "papers\\2025\\npj Heritage Science\\Multiscale hierarchy denoising method for heritage building point cloud model noise removal.pdf",
+    "href": "/articles/s40494-025-01639-5"
+  },
+  {
+    "title": "Partial contrastive point cloud self-supervised representation learning",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:27",
+    "file_size": 2779412,
+    "file_path": "papers\\2025\\Scientific Reports\\Partial contrastive point cloud self-supervised representation learning.pdf",
+    "href": "/articles/s41598-025-98521-y"
+  },
+  {
+    "title": "Automatic measurement of proximal femoral morphological parameters using point cloud semantic segmentation technology",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:33",
+    "file_size": 4515744,
+    "file_path": "papers\\2025\\Scientific Reports\\Automatic measurement of proximal femoral morphological parameters using point cloud semantic segmentation technology.pdf",
+    "href": "/articles/s41598-025-94310-9"
+  },
+  {
+    "title": "Cross modal networks for point cloud semantic segmentation of Chinese ancient buildings",
+    "year": 2025,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:21:36",
+    "file_size": 3654946,
+    "file_path": "papers\\2025\\npj Heritage Science\\Cross modal networks for point cloud semantic segmentation of Chinese ancient buildings.pdf",
+    "href": "/articles/s40494-025-01701-2"
+  },
+  {
+    "title": "SPCNNet: spiking point cloud neural network for morphological neuron classification",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:39",
+    "file_size": 2669514,
+    "file_path": "papers\\2026\\Scientific Reports\\SPCNNet spiking point cloud neural network for morphological neuron classification.pdf",
+    "href": "/articles/s41598-026-38839-3"
+  },
+  {
+    "title": "Multi-stage refinement network for point cloud completion based on geodesic attention",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:42",
+    "file_size": 2582337,
+    "file_path": "papers\\2025\\Scientific Reports\\Multi-stage refinement network for point cloud completion based on geodesic attention.pdf",
+    "href": "/articles/s41598-025-86704-6"
+  },
+  {
+    "title": "Development of a stream DTM generation methodology using UAV-based SfM and LiDAR point cloud",
+    "year": 2026,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:21:45",
+    "file_size": 3639397,
+    "file_path": "papers\\2026\\Scientific Reports\\Development of a stream DTM generation methodology using UAV-based SfM and LiDAR point cloud.pdf",
+    "href": "/articles/s41598-026-35473-x"
+  },
+  {
+    "title": "Learning discriminative universal background knowledge for few-shot point cloud semantic segmentation of architectural cultural heritage",
+    "year": 2026,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:21:53",
+    "file_size": 7988092,
+    "file_path": "papers\\2026\\npj Heritage Science\\Learning discriminative universal background knowledge for few-shot point cloud semantic segmentation of architectural cultural heritage.pdf",
+    "href": "/articles/s40494-025-02292-8"
+  },
+  {
+    "title": "Deformation and disease detection of Tulou based on multi-source 3D point cloud fusion",
+    "year": 2026,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:21:57",
+    "file_size": 9962542,
+    "file_path": "papers\\2026\\npj Heritage Science\\Deformation and disease detection of Tulou based on multi-source 3D point cloud fusion.pdf",
+    "href": "/articles/s40494-026-02333-w"
+  },
+  {
+    "title": "Arch dam point cloud segmentation based on deep feature learning and normal vector data optimization",
+    "year": 2024,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:01",
+    "file_size": 13536418,
+    "file_path": "papers\\2024\\Scientific Reports\\Arch dam point cloud segmentation based on deep feature learning and normal vector data optimization.pdf",
+    "href": "/articles/s41598-024-77230-y"
+  },
+  {
+    "title": "Ganet: graph attention based Terracotta Warriors point cloud completion network",
+    "year": 2024,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:22:04",
+    "file_size": 2545465,
+    "file_path": "papers\\2024\\npj Heritage Science\\Ganet graph attention based Terracotta Warriors point cloud completion network.pdf",
+    "href": "/articles/s40494-024-01487-9"
+  },
+  {
+    "title": "Combined image block and DBSCAN processing for large field of view structured light point cloud denoising",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:08",
+    "file_size": 10090396,
+    "file_path": "papers\\2025\\Scientific Reports\\Combined image block and DBSCAN processing for large field of view structured light point cloud denoising.pdf",
+    "href": "/articles/s41598-025-28352-4"
+  },
+  {
+    "title": "Automated detection of cylindrical structures in complex pipelines using iterative point cloud segmentation and high-precision fitting",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:14",
+    "file_size": 5166917,
+    "file_path": "papers\\2025\\Scientific Reports\\Automated detection of cylindrical structures in complex pipelines using iterative point cloud segmentation and high-precision fitting.pdf",
+    "href": "/articles/s41598-025-30323-8"
+  },
+  {
+    "title": "Individual segmentation method of ancient architectural components based on point cloud and construction techniques",
+    "year": 2025,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:22:17",
+    "file_size": 5526637,
+    "file_path": "papers\\2025\\npj Heritage Science\\Individual segmentation method of ancient architectural components based on point cloud and construction techniques.pdf",
+    "href": "/articles/s40494-025-02246-0"
+  },
+  {
+    "title": "Geometry-aware point cloud clustering for spherical-component aggregate modeling",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:21",
+    "file_size": 5480658,
+    "file_path": "papers\\2025\\Scientific Reports\\Geometry-aware point cloud clustering for spherical-component aggregate modeling.pdf",
+    "href": "/articles/s41598-025-32832-y"
+  },
+  {
+    "title": "Detecting continuous structural heterogeneity in single molecule localization microscopy data with a point cloud variational auto-encoder",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:25",
+    "file_size": 18846260,
+    "file_path": "papers\\2025\\Scientific Reports\\Detecting continuous structural heterogeneity in single molecule localization microscopy data with a point cloud variational auto-encoder.pdf",
+    "href": "/articles/s41598-025-31201-z"
+  },
+  {
+    "title": "Bridging domain gaps in agricultural 3D point cloud classification using adversarial domain adaptation",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:28",
+    "file_size": 2586629,
+    "file_path": "papers\\2025\\Scientific Reports\\Bridging domain gaps in agricultural 3D point cloud classification using adversarial domain adaptation.pdf",
+    "href": "/articles/s41598-025-26225-4"
+  },
+  {
+    "title": "Three stream fusion network with color aware transformer for image to point cloud registration",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:31",
+    "file_size": 8332494,
+    "file_path": "papers\\2025\\Scientific Reports\\Three stream fusion network with color aware transformer for image to point cloud registration.pdf",
+    "href": "/articles/s41598-025-28729-5"
+  },
+  {
+    "title": "Small Underwater Objects 3D Point Cloud Dataset Using Mechanical Scanning Sonar",
+    "year": 2026,
+    "journal": "Scientific Data",
+    "download_time": "2026-06-18 17:22:36",
+    "file_size": 2876854,
+    "file_path": "papers\\2026\\Scientific Data\\Small Underwater Objects 3D Point Cloud Dataset Using Mechanical Scanning Sonar.pdf",
+    "href": "/articles/s41597-026-07070-0"
+  },
+  {
+    "title": "A noise-reduction algorithm for raw 3D point cloud data of asphalt pavement surface texture",
+    "year": 2024,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:40",
+    "file_size": 7284261,
+    "file_path": "papers\\2024\\Scientific Reports\\A noise-reduction algorithm for raw 3D point cloud data of asphalt pavement surface texture.pdf",
+    "href": "/articles/s41598-024-65233-8"
+  },
+  {
+    "title": "Application of 3D laser scanning technology for mapping and accuracy assessment of the point cloud model for the Great Achievement Palace heritage building",
+    "year": 2024,
+    "journal": "npj Heritage Science",
+    "download_time": "2026-06-18 17:22:43",
+    "file_size": 5087328,
+    "file_path": "papers\\2024\\npj Heritage Science\\Application of 3D laser scanning technology for mapping and accuracy assessment of the point cloud model for the Great Achievement Palace heritage building.pdf",
+    "href": "/articles/s40494-024-01252-y"
+  },
+  {
+    "title": "Nutritional assessment system integrating semantic segmentation and point cloud modeling techniques",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:46",
+    "file_size": 3696598,
+    "file_path": "papers\\2025\\Scientific Reports\\Nutritional assessment system integrating semantic segmentation and point cloud modeling techniques.pdf",
+    "href": "/articles/s41598-025-23096-7"
+  },
+  {
+    "title": "Deep segmentation of 3+1D radar point cloud for real-time roadside traffic user detection",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:22:50",
+    "file_size": 5171191,
+    "file_path": "papers\\2025\\Scientific Reports\\Deep segmentation of 3+1D radar point cloud for real-time roadside traffic user detection.pdf",
+    "href": "/articles/s41598-025-23019-6"
+  },
+  {
+    "title": "Measurements of metastable helium in Earth’s atmosphere by resonance lidar",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:38:11",
+    "file_size": 1073089,
+    "file_path": "papers\\2022\\Nature Communications\\Measurements of metastable helium in Earth’s atmosphere by resonance lidar.pdf",
+    "href": "/articles/s41467-022-33751-6"
+  },
+  {
+    "title": "Lidar reveals pre-Hispanic low-density urbanism in the Bolivian Amazon",
+    "year": 2022,
+    "journal": "Nature",
+    "download_time": "2026-06-18 17:38:22",
+    "file_size": 77530468,
+    "file_path": "papers\\2022\\Nature\\Lidar reveals pre-Hispanic low-density urbanism in the Bolivian Amazon.pdf",
+    "href": "/articles/s41586-022-04780-4"
+  },
+  {
+    "title": "Quantum and non-local effects offer over 40 dB noise resilience advantage towards quantum lidar",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:38:24",
+    "file_size": 1123228,
+    "file_path": "papers\\2022\\Nature Communications\\Quantum and non-local effects offer over 40 dB noise resilience advantage towards quantum lidar.pdf",
+    "href": "/articles/s41467-022-33376-9"
+  },
+  {
+    "title": "Quantum-enhanced Doppler lidar",
+    "year": 2022,
+    "journal": "npj Quantum Information",
+    "download_time": "2026-06-18 17:38:26",
+    "file_size": 785352,
+    "file_path": "papers\\2022\\npj Quantum Information\\Quantum-enhanced Doppler lidar.pdf",
+    "href": "/articles/s41534-022-00662-9"
+  },
+  {
+    "title": "UPRLIMET: UPstream Regional LiDAR Model for Extent of Trout in stream networks",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:38:28",
+    "file_size": 2424281,
+    "file_path": "papers\\2022\\Scientific Reports\\UPRLIMET UPstream Regional LiDAR Model for Extent of Trout in stream networks.pdf",
+    "href": "/articles/s41598-022-23754-0"
+  },
+  {
+    "title": "A large-scale microelectromechanical-systems-based silicon photonics LiDAR",
+    "year": 2022,
+    "journal": "Nature",
+    "download_time": "2026-06-18 17:38:31",
+    "file_size": 6817328,
+    "file_path": "papers\\2022\\Nature\\A large-scale microelectromechanical-systems-based silicon photonics LiDAR.pdf",
+    "href": "/articles/s41586-022-04415-8"
+  },
+  {
+    "title": "Shipborne oceanic high-spectral-resolution lidar for accurate estimation of seawater depth-resolved optical properties",
+    "year": 2022,
+    "journal": "Science",
+    "download_time": "2026-06-18 17:38:49",
+    "file_size": 3603089,
+    "file_path": "papers\\2022\\Science\\Shipborne oceanic high-spectral-resolution lidar for accurate estimation of seawater depth-resolved optical properties.pdf",
+    "href": "/articles/s41377-022-00951-0"
+  },
+  {
+    "title": "Storage method of multi-channel lidar data based on tree structure",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:38:51",
+    "file_size": 1918512,
+    "file_path": "papers\\2022\\Scientific Reports\\Storage method of multi-channel lidar data based on tree structure.pdf",
+    "href": "/articles/s41598-022-13138-9"
+  },
+  {
+    "title": "LiDAR–camera fusion for road detection using a recurrent conditional random field model",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:38:53",
+    "file_size": 3069757,
+    "file_path": "papers\\2022\\Scientific Reports\\LiDAR–camera fusion for road detection using a recurrent conditional random field model.pdf",
+    "href": "/articles/s41598-022-14438-w"
+  },
+  {
+    "title": "Deep learning-based robust positioning for all-weather autonomous driving",
+    "year": 2022,
+    "journal": "Nature Machine Intelligence",
+    "download_time": "2026-06-18 17:38:56",
+    "file_size": 5131135,
+    "file_path": "papers\\2022\\Nature Machine Intelligence\\Deep learning-based robust positioning for all-weather autonomous driving.pdf",
+    "href": "/articles/s42256-022-00520-5"
+  },
+  {
+    "title": "Black carbon aerosol number and mass concentration measurements by picosecond short-range elastic backscatter lidar",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:38:58",
+    "file_size": 4975844,
+    "file_path": "papers\\2022\\Scientific Reports\\Black carbon aerosol number and mass concentration measurements by picosecond short-range elastic backscatter lidar.pdf",
+    "href": "/articles/s41598-022-11954-7"
+  },
+  {
+    "title": "Revealing microhabitat requirements of an endangered specialist lizard with LiDAR",
+    "year": 2022,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:39:00",
+    "file_size": 2495851,
+    "file_path": "papers\\2022\\Scientific Reports\\Revealing microhabitat requirements of an endangered specialist lizard with LiDAR.pdf",
+    "href": "/articles/s41598-022-08524-2"
+  },
+  {
+    "title": "Metasurface-enhanced light detection and ranging technology",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:39:02",
+    "file_size": 2759282,
+    "file_path": "papers\\2022\\Nature Communications\\Metasurface-enhanced light detection and ranging technology.pdf",
+    "href": "/articles/s41467-022-33450-2"
+  },
+  {
+    "title": "Improved sampling scheme for LiDAR in Lissajous scanning mode",
+    "year": 2022,
+    "journal": "Microsystems & Nanoengineering",
+    "download_time": "2026-06-18 17:39:04",
+    "file_size": 1524095,
+    "file_path": "papers\\2022\\Microsystems & Nanoengineering\\Improved sampling scheme for LiDAR in Lissajous scanning mode.pdf",
+    "href": "/articles/s41378-022-00397-9"
+  },
+  {
+    "title": "Video-rate high-precision time-frequency multiplexed 3D coherent ranging",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:39:06",
+    "file_size": 3551242,
+    "file_path": "papers\\2022\\Nature Communications\\Video-rate high-precision time-frequency multiplexed 3D coherent ranging.pdf",
+    "href": "/articles/s41467-022-29177-9"
+  },
+  {
+    "title": "Low-noise frequency-agile photonic integrated lasers for coherent ranging",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "download_time": "2026-06-18 17:39:12",
+    "file_size": 4112757,
+    "file_path": "papers\\2022\\Nature Communications\\Low-noise frequency-agile photonic integrated lasers for coherent ranging.pdf",
+    "href": "/articles/s41467-022-30911-6"
+  },
+  {
+    "title": "All-solid-state spatial light modulator with independent phase and amplitude control for three-dimensional LiDAR applications",
+    "year": 2020,
+    "journal": "Nature Nanotechnology",
+    "download_time": "2026-06-18 17:41:27",
+    "file_size": 3743478,
+    "file_path": "papers\\2020\\Nature Nanotechnology\\All-solid-state spatial light modulator with independent phase and amplitude control for three-dimensional LiDAR applications.pdf",
+    "href": "/articles/s41565-020-00787-y"
+  },
+  {
+    "title": "Monitoring atmospheric particulate matters using vertically resolved measurements of a polarization lidar, in-situ recordings and satellite data over Tehran, Iran",
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:41:31",
+    "file_size": 6392683,
+    "file_path": "papers\\2020\\Scientific Reports\\Monitoring atmospheric particulate matters using vertically resolved measurements of a polarization lidar, in-situ recordings and satellite data over Tehran, Iran.pdf",
+    "href": "/articles/s41598-020-76947-w"
+  },
+  {
+    "title": "Inverse-designed non-reciprocal pulse router for chip-based LiDAR",
+    "year": 2020,
+    "journal": "Nature Photonics",
+    "download_time": "2026-06-18 17:41:39",
+    "file_size": 9433340,
+    "file_path": "papers\\2020\\Nature Photonics\\Inverse-designed non-reciprocal pulse router for chip-based LiDAR.pdf",
+    "href": "/articles/s41566-020-0606-0"
+  },
+  {
+    "title": "Lidar observations of large-amplitude mountain waves in the stratosphere above Tierra del Fuego, Argentina",
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:41:56",
+    "file_size": 2369496,
+    "file_path": "papers\\2020\\Scientific Reports\\Lidar observations of large-amplitude mountain waves in the stratosphere above Tierra del Fuego, Argentina.pdf",
+    "href": "/articles/s41598-020-71443-7"
+  },
+  {
+    "title": "Evaluating the integrity of forested riparian buffers over a large area using LiDAR data and Google Earth Engine",
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:42:00",
+    "file_size": 17083709,
+    "file_path": "papers\\2020\\Scientific Reports\\Evaluating the integrity of forested riparian buffers over a large area using LiDAR data and Google Earth Engine.pdf",
+    "href": "/articles/s41598-020-69743-z"
+  },
+  {
+    "title": "Author Correction: Space lidar observations constrain longwave cloud feedback",
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:42:03",
+    "file_size": 851753,
+    "file_path": "papers\\2020\\Scientific Reports\\Author Correction Space lidar observations constrain longwave cloud feedback.pdf",
+    "href": "/articles/s41598-020-74323-2"
+  },
+  {
+    "title": "Repeated giant earthquakes on the Wairarapa fault, New Zealand, revealed by Lidar-based paleoseismology",
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:42:07",
+    "file_size": 2184021,
+    "file_path": "papers\\2020\\Scientific Reports\\Repeated giant earthquakes on the Wairarapa fault, New Zealand, revealed by Lidar-based paleoseismology.pdf",
+    "href": "/articles/s41598-020-59229-3"
+  },
+  {
+    "title": "Application of Ground-Based LiDAR for Analysing Oil Palm Canopy Properties on the Occurrence of Basal Stem Rot (BSR) Disease",
+    "year": 2020,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 17:42:11",
+    "file_size": 4903605,
+    "file_path": "papers\\2020\\Scientific Reports\\Application of Ground-Based LiDAR for Analysing Oil Palm Canopy Properties on the Occurrence of Basal Stem Rot (BSR) Disease.pdf",
+    "href": "/articles/s41598-020-62275-6"
+  },
+  {
+    "title": "Monumental architecture at Aguada Fénix and the rise of Maya civilization",
+    "year": 2020,
+    "journal": "Nature",
+    "download_time": "2026-06-18 17:42:19",
+    "file_size": 2007421,
+    "file_path": "papers\\2020\\Nature\\Monumental architecture at Aguada Fénix and the rise of Maya civilization.pdf",
+    "href": "/articles/s41586-020-2343-4"
+  },
+  {
+    "title": "Massively parallel coherent laser ranging using a soliton microcomb",
+    "year": 2020,
+    "journal": "Nature",
+    "download_time": "2026-06-18 17:42:32",
+    "file_size": 11331585,
+    "file_path": "papers\\2020\\Nature\\Massively parallel coherent laser ranging using a soliton microcomb.pdf",
+    "href": "/articles/s41586-020-2239-3"
+  },
+  {
+    "title": "Surface and underwater human pose recognition based on temporal 3D point cloud deep learning",
+    "year": 2024,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 18:11:04",
+    "file_size": 4744935,
+    "file_path": "papers\\2024\\Scientific Reports\\Surface and underwater human pose recognition based on temporal 3D point cloud deep learning.pdf",
+    "href": "/articles/s41598-023-50658-4"
+  },
+  {
+    "title": "3D point cloud lithology identification based on stratigraphically constrained continuous clustering",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 18:11:22",
+    "file_size": 5412422,
+    "file_path": "papers\\2025\\Scientific Reports\\3D point cloud lithology identification based on stratigraphically constrained continuous clustering.pdf",
+    "href": "/articles/s41598-025-18946-3"
+  },
+  {
+    "title": "AI-driven point cloud framework for predicting solder joint reliability using 3D FEA data",
+    "year": 2025,
+    "journal": "Scientific Reports",
+    "download_time": "2026-06-18 18:11:40",
+    "file_size": 3624046,
+    "file_path": "papers\\2025\\Scientific Reports\\AI-driven point cloud framework for predicting solder joint reliability using 3D FEA data.pdf",
+    "href": "/articles/s41598-025-06902-0"
+  }
+]

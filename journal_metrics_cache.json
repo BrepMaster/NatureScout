@@ -1,0 +1,162 @@
+{
+  "npj Heritage Science": {
+    "name": "npj Heritage Science",
+    "jcr_if": 5.2,
+    "jcr_zone": "Q1"
+  },
+  "Nature Communications": {
+    "name": "Nature Communications",
+    "jcr_if": 18.1,
+    "jcr_zone": "Q1"
+  },
+  "Nature Methods": {
+    "name": "Nature Methods",
+    "jcr_if": 28.3,
+    "jcr_zone": "Q1"
+  },
+  "Scientific Reports": {
+    "name": "Scientific Reports",
+    "jcr_if": 4.9,
+    "jcr_zone": "Q1"
+  },
+  "Scientific Data": {
+    "name": "Scientific Data",
+    "jcr_if": 6.9,
+    "jcr_zone": "Q1"
+  },
+  "Nature Machine Intelligence": {
+    "name": "Nature Machine Intelligence",
+    "jcr_if": 29.8,
+    "jcr_zone": "Q1"
+  },
+  "Nature Computational Science": {
+    "name": "Nature Computational Science",
+    "jcr_if": 20.3,
+    "jcr_zone": "Q1"
+  },
+  "Nature Cardiovascular Research": {
+    "name": "Nature Cardiovascular Research",
+    "jcr_if": 12.5,
+    "jcr_zone": "Q1"
+  },
+  "Nature Photonics": {
+    "name": "Nature Photonics",
+    "jcr_if": 38.1,
+    "jcr_zone": "Q1"
+  },
+  "npj Digital Medicine": {
+    "name": "npj Digital Medicine",
+    "jcr_if": 18.0,
+    "jcr_zone": "Q1"
+  },
+  "Communications Medicine": {
+    "name": "Communications Medicine",
+    "jcr_if": 7.4,
+    "jcr_zone": "Q1"
+  },
+  "Communications Engineering": {
+    "name": "Communications Engineering",
+    "jcr_if": 7.0,
+    "jcr_zone": "Q1"
+  },
+  "Communications Biology": {
+    "name": "Communications Biology",
+    "jcr_if": 5.8,
+    "jcr_zone": "Q1"
+  },
+  "npj Biofilms and Microbiomes": {
+    "name": "npj Biofilms and Microbiomes",
+    "jcr_if": 11.4,
+    "jcr_zone": "Q1"
+  },
+  "Nature": {
+    "name": "Nature",
+    "jcr_if": 56.1,
+    "jcr_zone": "Q1"
+  },
+  "Nature Electronics": {
+    "name": "Nature Electronics",
+    "jcr_if": 42.3,
+    "jcr_zone": "Q1"
+  },
+  "Nature Materials": {
+    "name": "Nature Materials",
+    "jcr_if": 38.5,
+    "jcr_zone": "Q1"
+  },
+  "Nature Chemistry": {
+    "name": "Nature Chemistry",
+    "jcr_if": 24.5,
+    "jcr_zone": "Q1"
+  },
+  "& Views": {
+    "name": "& Views",
+    "jcr_if": 0.5,
+    "jcr_zone": "Q4"
+  },
+  "s & Opinion": {
+    "name": "s & Opinion",
+    "jcr_if": 3.1,
+    "jcr_zone": "Q2"
+  },
+  "Communications Earth & Environment": {
+    "name": "Communications Earth & Environment",
+    "jcr_if": 8.9,
+    "jcr_zone": "Q1"
+  },
+  "Nature Protocols": {
+    "name": "Nature Protocols",
+    "jcr_if": 18.4,
+    "jcr_zone": "Q1"
+  },
+  "Nature Chemical Biology": {
+    "name": "Nature Chemical Biology",
+    "jcr_if": 15.8,
+    "jcr_zone": "Q1"
+  },
+  "Communications Physics": {
+    "name": "Communications Physics",
+    "jcr_if": 5.8,
+    "jcr_zone": "Q1"
+  },
+  "npj Urban Sustainability": {
+    "name": "npj Urban Sustainability",
+    "jcr_if": 10.9,
+    "jcr_zone": "Q1"
+  },
+  "Nature Geoscience": {
+    "name": "Nature Geoscience",
+    "jcr_if": 20.6,
+    "jcr_zone": "Q1"
+  },
+  "npj Climate and Atmospheric Science": {
+    "name": "npj Climate and Atmospheric Science",
+    "jcr_if": 9.6,
+    "jcr_zone": "Q1"
+  },
+  "Science": {
+    "name": "Science",
+    "jcr_if": 47.3,
+    "jcr_zone": "Q1"
+  },
+  "npj Quantum Information": {
+    "name": "npj Quantum Information",
+    "jcr_if": 9.0,
+    "jcr_zone": "Q1"
+  },
+  "Highlights": {
+    "name": "Highlights",
+    "jcr_if": 0.0,
+    "jcr_zone": null
+  },
+  "Microsystems & Nanoengineering": {
+    "name": "Microsystems & Nanoengineering",
+    "jcr_if": 11.1,
+    "jcr_zone": "Q1"
+  },
+  "Nature Nanotechnology": {
+    "name": "Nature Nanotechnology",
+    "jcr_if": 37.5,
+    "jcr_zone": "Q1"
+  }
+}
